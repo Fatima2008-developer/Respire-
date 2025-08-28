@@ -1,0 +1,128 @@
+﻿<Page x:Class="Respire_.EMphysema"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="EMphysema">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+
+                <TextBlock Text="Emphysema" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-145,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+
+Emphysema is a long-term lung condition that causes shortness of breath. Over time, the condition damages the thin walls of the air
+                    sacs in the lungs called alveoli. In healthy lungs, these sacs stretch and fill with air when you breathe in.
+                    The elastic sacs help the air leave when you breathe out. But when the air sacs are damaged in emphysema, 
+                    it's hard to move air out of your lungs. This doesn't leave room for fresh, oxygen-rich air to enter 
+                    your lungs.
+
+Symptoms of emphysema include trouble breathing, especially with activity, and a wheezing sound when breathing out.
+                    How severe the condition is can vary.
+
+Smoking is the leading cause of emphysema. Treatment can help with symptoms and may slow how fast the condition gets worse.
+                    But it can't reverse the damage.
+
+You can have emphysema for many years without noticing any symptoms. They usually begin gradually and include:<LineBreak/>
+
+You may start avoiding activities that cause you to be short of breath, so the symptoms don't become a problem until they keep
+                    you from doing daily tasks. Emphysema eventually causes trouble breathing even while you're resting.
+
+Emphysema is one of the two common types of chronic obstructive pulmonary disease (COPD). The other common type is chronic 
+                    bronchitis. In chronic bronchitis, the lining of the tubes that carry air to your lungs, called bronchial 
+                    tubes, become irritated and swollen. This inflammation limits the space for air to move in and out of the
+                    lungs and makes extra mucus that blocks the airways. Emphysema and chronic bronchitis often occur together,
+                    so the general term COPD may be used.<LineBreak/>
+
+Exacerbations
+Even with ongoing treatment, you may have times when symptoms become worse for days or weeks. This is called an acute exacerbation . It may lead to lung failure if you don't receive prompt treatment.
+
+Exacerbations may be caused by a respiratory infection, air pollution or other things that trigger inflammation. Whatever the cause, it's important to get medical help promptly if you notice an ongoing worsening cough or extra mucus, or if you have a harder time breathing.
+
+
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+Normally, alveoli are like small elastic balloons that expand and contract with each breath.<LineBreak/>
+ In emphysema:<LineBreak/>
+
+   The walls of the alveoli break down and merge into larger, less efficient sacs<LineBreak/>
+   This reduces oxygen exchange<LineBreak/>
+   Lungs lose elasticity, making it hard to breathe out<LineBreak/>
+Carbon dioxide gets trapped in the lungs, and oxygen intake drops<LineBreak/>
+
+        <TextBlock Text="Causes And Risk Factors" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+Smoking – 1 cause (accounts for 85–90% of cases)<LineBreak/>
+ Long-term exposure to air pollutants<LineBreak/>
+Chemical fumes or dust (e.g., in workplaces)<LineBreak/>
+Alpha-1 Antitrypsin Deficiency (genetic form)<LineBreak/>
+Biomass smoke (firewood, cooking smoke)<LineBreak/>
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+Persistent shortness of breath, even at rest<LineBreak/>
+Chronic cough (often dry or with mucus)<LineBreak/>
+Barrel-shaped chest from overinflated lungs<LineBreak/>
+Fatigue and weight loss<LineBreak/>
+Cyanosis (bluish skin/lips) in severe cases<LineBreak/>
+ Often worsens slowly over time (progressive)<LineBreak/>
+
+        <TextBlock Text="Medical Treatments" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+here is no cure, but symptoms can be managed and progression slowed:<LineBreak/>
+
+Bronchodilators – open airways<LineBreak/>
+Inhaled steroids – reduce inflammation<LineBreak/>
+Oxygen therapy – for low oxygen levels<LineBreak/>
+Antibiotics – for infections<LineBreak/>
+Flu and  pneumonia vaccines – to prevent complications<LineBreak/>
+Pulmonary rehabilitation – improves lung function<LineBreak/>
+Quit smoking – most important step<LineBreak/>
+
+In very severe cases:<LineBreak/>
+
+Surgery (lung volume reduction or transplant)<LineBreak/>
+
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+
+These do not cure emphysema but may help relieve symptoms:<LineBreak/>
+
+Ginger + turmeric tea – anti-inflammatory<LineBreak/>
+Steam inhalation – opens airways<LineBreak/>
+Garlic + honey syrup – eases cough and  boosts immunity<LineBreak/>
+Mullein leaf tea – traditionally used for lung support<LineBreak/>
+Foods rich in vitamin C – strengthen lungs<LineBreak/>
+Breathing exercises (pursed-lip breathing)<LineBreak/>
+Black seed oil<LineBreak/>
+ These should be used alongside medical care, not in place of it.<LineBreak/>
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+Stop smoking completely<LineBreak/>
+ Avoid exposure to dust, fumes, and smoke<LineBreak/>
+Keep your environment clean and ventilated<LineBreak/>
+Exercise regularly (as advised by doctor)<LineBreak/>
+Stick to medications and inhalers<LineBreak/>
+ Eat a lung-friendly diet (fruits, omega-3, antioxidants)<LineBreak/>
+Sleep upright or with support to ease breathing<LineBreak/>
+Go for regular lung checkups<LineBreak/>
+
+ Summary<LineBreak/>
+
+Emphysema is a chronic lung condition that destroys the walls of the alveoli, making it hard to breathe out.
+ It causes shortness of breath, chronic cough, and lung damage.
+ There’s no cure, but treatment, healthy lifestyle, and avoiding smoke can help patients breathe better and live longer.
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

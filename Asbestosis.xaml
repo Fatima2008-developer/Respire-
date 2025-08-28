@@ -1,0 +1,191 @@
+﻿<Page x:Class="Respire_.Asbestosis"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Asbestosis">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+                <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+                    
+                    
+                    
+                    
+Asbestosis is a lung disease that occurs in people who inhale asbestos fibers and dust over a long period of time.
+                    Asbestos is a mineral that forms tiny and long-lasting fibers when it’s in the air.
+                    People in certain industries and occupations like construction, manufacturing, mining, milling,
+                    mechanics and electricians (especially those who worked before the 1970s) are most at risk for asbestosis. 
+                    People who remove asbestos products are also at risk, as are people who served in the Navy on ships where
+                    asbestos was in use.<LineBreak/>
+
+When asbestos fibers and dust get into your lungs, they can cause fibrosis (thickening and scarring of your lungs). 
+                    Asbestos can also cause the membranes surrounding your lungs (pleura) to thicken. This scarring and 
+                    thickening of your lung tissue can make breathing difficult.
+
+In some cases, asbestosis can lead to life-threatening health complications. In severe cases, 
+                    asbestosis can be fatal. Asbestos exposure can also increase your risk of lung cancer.<LineBreak/>
+
+What is asbestos?<LineBreak/>
+Asbestos is a group of six natural mineral fibers. These fibers are known for their strength and fire- 
+                    and chemical-resistant properties. Because of these qualities, the manufacturing and building
+                    industries use asbestos to:<LineBreak/>
+
+Strengthen cement and plastics.<LineBreak/>
+Provide insulation.<LineBreak/>
+Fireproof buildings, textiles and military vehicles.<LineBreak/>
+Absorb sound.<LineBreak/>
+Asbestos fibers may be white, blue, brown, gray or green. <LineBreak/>
+                    asbestos fibers (called chrysotile) are the most widely used worldwide.<LineBreak/>
+
+How common is asbestos exposure?<LineBreak/>
+Everyone is exposed to asbestos at some point in their life. Low levels of asbestos are virtually everywhere.
+                    Most people don’t get an asbestos-related disease. People who get an asbestos-related disease
+                    tend to have had exposure on a regular basis and over a long period of time.<LineBreak/>
+
+The risk of asbestos exposure on the job was highest before the 1970s,
+                    though asbestos exposure can still occur today. Because it takes a long time to develop symptoms,
+                    providers are still diagnosing many new cases of asbestosis. Regulation of on-the-job exposure to asbestos
+                    has reduced the risk of asbestosis, but even with these regulations, workers can be exposed by accident.<LineBreak/>
+
+
+
+According to the World Health Organization (WHO), millions of people face exposure to asbestos,
+                    mostly in the workplace. It’s hard to estimate how many people are living with asbestosis and 
+                    other asbestos-related diseases because signs of the disease may not show up for 30 or 40 years.
+                    Some studies show that up to 20% of all workers who breathe in asbestos will develop a disease
+                    from exposure to asbestos. Not all workers who develop asbestos related disease will have asbestosis. 
+                    There are other diseases that asbestos can cause, including:<LineBreak/>
+
+Interstitial lung disease (ILD).<LineBreak/>
+Pleural effusion.<LineBreak/>
+Certain kinds of lung cancer, including pleural mesothelioma.<LineBreak/>
+                    
+                <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    
+                    
+The main cause of asbestosis is inhaling tiny asbestos fibers or dust. Asbestos fibers are not harmful unless they release into the air. When they are released, the fibers break down into tiny particles. The particles become airborne, and we inhale them. Then they collect in the lungs, causing scarring and inflammation. Scarred lung tissue is stiff and unable to expand, which makes it hard to breathe.
+
+The longer you had exposure to asbestos and the more intense the exposure, the higher your chances of developing asbestosis.
+
+Building and manufacturing industries used asbestos widely in the past. People who work in these industries and repeatedly inhale asbestos particles are the most at risk for developing asbestosis.
+
+Breathing in asbestos particles in the air causes asbestosis. Undisturbed asbestos — such as in insulation or tile —
+                    doesn’t increase your risk of the disease.<LineBreak/>
+
+
+Your healthcare provider will examine you and ask about your medical history.
+                    Remember to tell them about your exposure to any harmful substances like asbestos.
+
+Your healthcare provider may also order tests to complete the diagnosis. These might include:<LineBreak/>
+
+A chest X-ray.<LineBreak/>
+A computed tomography (CT) scan.<LineBreak/>
+Lung function tests like spirometry.<LineBreak/>
+Bronchoscopy.<LineBreak/>
+                <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+When asbestos fibers are inhaled, they lodge deep in the alveoli.
+ The body tries to remove them, but fails.
+ This leads to:<LineBreak/>
+
+  Chronic inflammation<LineBreak/>
+  Fibrosis (scarring) of lung tissue<LineBreak/>
+  Thickening of the lung lining (pleura)<LineBreak/>
+Over time, the lungs become stiff and can’t expand fully — resulting in restrictive lung disease and reduced oxygen exchange.<LineBreak/>
+
+                <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+              
+Gradual onset of shortness of breath <LineBreak/>
+ Persistent dry cough<LineBreak/>
+ Chest tightness or pain<LineBreak/>
+ Crackles (velcro-like sounds) on auscultation<LineBreak/>
+ Clubbing of fingers (in advanced cases)<LineBreak/>
+
+                <TextBlock Text="Complications" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Respiratory failure<LineBreak/>
+Lung cancer<LineBreak/>
+Mesothelioma<LineBreak/>
+Pulmonary hypertension<LineBreak/>
+ Heart strain (cor pulmonale)<LineBreak/>
+
+                <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+              
+There is no cure, but treatment focuses on managing symptoms and preventing complications:<LineBreak/>
+
+Oxygen therapy (if hypoxic)<LineBreak/>
+Pulmonary rehabilitation<LineBreak/>
+Bronchodilators (in some cases)<LineBreak/>
+Vaccinations (influenza, pneumococcus)<LineBreak/>
+Avoid further exposure to asbestos<LineBreak/>
+ Regular screening for lung cancer<LineBreak/>
+ In severe cases: lung transplant<LineBreak/>
+
+                <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+Asbestosis is not treatable with herbs, but some natural remedies may support general lung health and inflammation reduction:<LineBreak/>
+
+Mullein tea: Traditionally used to soothe the lungs<LineBreak/>
+Licorice root: Anti-inflammatory effects<LineBreak/>
+Turmeric and black pepper: Curcumin reduces inflammation<LineBreak/>
+Eucalyptus steam inhalation: Helps with congestion<LineBreak/>
+Ginger tea: Improves circulation and immunity<LineBreak/>
+Black seed/Black seed oil<LineBreak/>
+
+ These are supportive only — not cures.<LineBreak/>
+
+                <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+              
+
+Avoid asbestos exposure (especially in old buildings or during renovations)<LineBreak/>
+Use protective gear (masks or respirators) if working around asbestos<LineBreak/>
+Do not smoke — greatly increases cancer risk<LineBreak/>
+ Install air purifiers in dusty environments<LineBreak/>
+ Eat an antioxidant-rich diet (e.g., berries, greens, citrus)<LineBreak/>
+ Stay up-to-date with lung checkups if exposed
+<LineBreak/>
+ Summary:<LineBreak/>
+
+Asbestosis is a chronic, irreversible lung disease caused by inhaling asbestos fibers,
+                    leading to lung scarring and progressive breathing issues. It's common in certain work 
+                    environments and requires medical monitoring, oxygen therapy, and cancer screening. Natural
+                    remedies may support lung function, but prevention is key.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+
+
+    </Grid>
+</Page>

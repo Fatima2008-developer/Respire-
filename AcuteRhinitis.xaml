@@ -1,0 +1,110 @@
+﻿<Page x:Class="Respire_.AcuteRhinitis"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AcuteRhinitis">
+
+    <Grid Background="{DynamicResource BackGround}">
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+                <TextBlock Text="Acute Rhinitis" Style="{DynamicResource textblock}" FontSize="39" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,-150,50,50"
+                        Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">                    
+                          
+ Acute rhinitis is a short-term inflammation of the nasal passages, usually caused by a viral infection like the common cold. It is characterized by symptoms such as a runny nose, sneezing, and nasal congestion. While most often caused by a virus, it can also result from allergies or bacterial infections. 
+Here's a more detailed explanation:
+What it is:<LineBreak/>
+Inflammation of the nasal passages: Acute rhinitis involves swelling and irritation of the mucous membranes lining the nose. <LineBreak/>
+Short-term: It's considered acute when it lasts less than six weeks. <LineBreak/>
+Commonly caused by: Viral infections, like the common cold, are the most frequent culprits. <LineBreak/>
+Other causes: Allergic reactions, bacterial infections, and irritants can also trigger acute rhinitis.<LineBreak/>
+                    
+                 
+                <TextBlock Text="Pathophysiology" Style="{DynamicResource textblock}" FontSize="39"/><LineBreak/>
+   
+                    
+ The nasal lining reacts to a virus (commonly rhinoviruses, coronaviruses, etc.)<LineBreak/>
+ The immune response causes inflammation and increased mucus production<LineBreak/>
+ Blood vessels in the nose become leaky and swollen, leading to stuffiness and runny nose<LineBreak/>
+ It may also spread to affect the throat or sinuses<LineBreak/>
+
+It typically lasts 3–7 days and is self-limiting.<LineBreak/>
+                    
+                <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="39"/><LineBreak/>
+
+ Nasal congestion or stuffy nose Runny nose (clear or yellowish discharge)<LineBreak/>
+     
+ Sneezing<LineBreak/>
+ Sore throat<LineBreak/>
+ Mild headache or fatigue<LineBreak/>
+ Sometimes mild fever<LineBreak/>
+ Possible post-nasal drip (mucus dripping into the throat)<LineBreak/>
+
+It’s usually mild, but can be uncomfortable or lead to sinus infections if untreated.<LineBreak/>
+
+Distinguishing from Allergic Rhinitis: <LineBreak/>
+While both can cause similar symptoms, allergic rhinitis is triggered by allergens like pollen or dust mites, 
+                    while acute rhinitis is more often viral.
+                    Allergic rhinitis can also be seasonal or year-round, depending on the allergen. 
+<LineBreak/>
+
+ <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="39"/><LineBreak/>
+   
+                    
+
+Viral rhinitis: Usually resolves on its own within a week or two.<LineBreak/>
+Allergic rhinitis: May require antihistamines, decongestants, or other allergy treatments.<LineBreak/>
+Bacterial rhinitis: May require antibiotics. <LineBreak/>
+Since it’s mostly viral, treatment focuses on symptom relief:<LineBreak/>
+                    Decongestants (e.g., pseudoephedrine, oxymetazoline nasal spray)<LineBreak/>
+                    Antihistamines(e.g., loratadine, cetirizine) — if there's an allergic component<LineBreak/>
+Saline nasal spray or irrigation<LineBreak/>
+Rest and hydration<LineBreak/>
+                    Antibiotics are NOT needed unless it leads to bacterial sinusitis<LineBreak/>
+                    
+                    
+               
+ <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="39"/><LineBreak/>
+
+These help soothe symptoms, not cure the virus.<LineBreak/>
+
+Steam inhalation with eucalyptus or peppermint<LineBreak/>
+Warm honey + lemon water for sore throat<LineBreak/>
+Ginger tea with cloves and honey — relieves congestion<LineBreak/>
+Garlic — natural antiviral and immune booster<LineBreak/>
+Menthol balm on the chest or under nose<LineBreak/>
+                    
+                                
+ <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="39"/><LineBreak/>
+
+
+ Wash hands frequently<LineBreak/>
+Avoid close contact with infected people<LineBreak/>
+ Keep rooms well-ventilated<LineBreak/>
+ Get enough rest to support immunity<LineBreak/>
+ Stay hydrated<LineBreak/>
+ Annual flu vaccine helps prevent complications
+
+
+<LineBreak/>
+Summary (Quick View)<LineBreak/>
+
+Acute rhinitis is a sudden inflammation of the nasal lining, commonly caused by cold viruses.
+                    It leads to sneezing, congestion, runny nose, and mild fever and sore throat.
+ It usually resolves within a week with rest, fluids, and symptom-relieving treatments 
+                    like decongestants, steam, and herbal teas.
+Good hygiene and avoiding exposure to sick individuals can help prevent it.
+
+                    
+                </TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+        
+    </Grid>
+</Page>

@@ -1,0 +1,110 @@
+﻿<Page x:Class="Respire_.Asthma"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Asthma">
+
+    <Grid Background="{DynamicResource BackGround }">
+
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}"> 
+            <StackPanel>
+                <TextBlock Text="Asthma" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+                    Asthma is a chronic lung condition where airways narrow and swell, producing extra mucus, making breathing
+                    difficult. This can cause symptoms like coughing, wheezing, shortness of breath, and chest tightness. Asthma
+                    is triggered by various factors, including allergens, smoke, cold air, exercise, and stress. <LineBreak/>
+More Details:<LineBreak/>
+Airway Inflammation: Asthma involves inflammation of the airways, causing them to narrow and swell. <LineBreak/>
+Bronchospasm: Muscles around the airways can tighten, further restricting airflow. <LineBreak/>
+Excess Mucus: The airways produce more mucus than normal, which can also block airflow. <LineBreak/>
+Varied Symptoms: Symptoms can vary in severity and frequency from person to person, and even for the same person over time. <LineBreak/>
+Common Triggers: Allergens (like pollen, pet dander, mold), smoke, cold air, exercise, and stress are common triggers that can initiate 
+                    an asthma attack. <LineBreak/>
+Chronic Condition: Asthma is a long-term condition, but it can be managed with proper treatment and by avoiding triggers. <LineBreak/>
+
+        <TextBlock Text="Pathophysiology" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/><LineBreak/>
+
+Inflammation causes swelling of the airway lining.<LineBreak/>
+ The muscles around the airways tighten (bronchospasm).<LineBreak/>
+ Excess mucus is produced, further narrowing the airways.<LineBreak/>
+ These changes make breathing difficult and cause asthma symptoms.<LineBreak/>
+        <TextBlock Text="Causes and Triggers" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+ Allergens: dust mites, pollen, mold, animal dander<LineBreak/>
+ Respiratory infections: cold, flu<LineBreak/>
+ Irritants: smoke, air pollution, strong odors, chemical fumes<LineBreak/>
+ Physical activity (exercise-induced asthma)<LineBreak/>
+ Weather changes (cold air, humidity)<LineBreak/>
+ Stress or strong emotions<LineBreak/>
+ Certain medications (e.g., aspirin, beta-blockers)<LineBreak/>
+                    Effects on the Body:<LineBreak/>
+
+ Restriction of airflow in and out of the lungs<LineBreak/>
+ Reduced oxygen supply during flare-ups<LineBreak/>
+ Decreased ability to exercise or perform daily activities<LineBreak/>
+ Severe cases may lead to life-threatening asthma attacks<LineBreak/>
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    
+Shortness of breath<LineBreak/>
+ Wheezing (a whistling sound when breathing)<LineBreak/>
+ Persistent coughing, especially at night or early morning<LineBreak/>
+ Chest tightness or pain<LineBreak/>
+ Trouble sleeping due to coughing or breathing difficulty<LineBreak/>
+
+
+
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Medications:<LineBreak/>
+
+   Inhaled corticosteroids to reduce airway inflammation<LineBreak/>
+   Bronchodilators (e.g., albuterol) for quick relief of symptoms<LineBreak/>
+   Long-term control medicines (e.g., leukotriene modifiers, biologics)<LineBreak/>
+Lifestyle adjustments:<LineBreak/>
+
+  Avoid known triggers<LineBreak/>
+   Regular medical check-ups<LineBreak/>
+   Use a peak flow meter to monitor breathing<LineBreak/>
+Emergency plan:<LineBreak/>
+
+   Always carry a rescue inhaler<LineBreak/>
+   Seek urgent care for severe attacks<LineBreak/>
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+ Ginger: reduces airway inflammation<LineBreak/>
+ Honey: soothes throat irritation and coughing<LineBreak/>
+ Garlic: may improve airway function<LineBreak/>
+ Turmeric: has anti-inflammatory properties<LineBreak/>
+ Steam inhalation with eucalyptus oil: helps clear airways<LineBreak/>
+ Note: These should complement—not replace—medical treatment.<LineBreak/>
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/><LineBreak/>
+
+
+ Keep living areas clean and dust-free<LineBreak/>
+ Wash bedding in hot water weekly to kill dust mites<LineBreak/>
+ Avoid smoking or exposure to smoke<LineBreak/>
+ Use air filters to reduce indoor allergens<LineBreak/>
+ Stay vaccinated (flu and pneumonia vaccines)<LineBreak/>
+ Warm up before exercising if you have exercise-induced asthma<LineBreak/>
+ Recognize early signs of an attack and act promptly<LineBreak/>
+
+Summary:<LineBreak/>
+
+Asthma is a chronic condition that affects the airways in the lungs, causing them to become inflamed, swollen, and narrow. This leads to difficulty in breathing, wheezing, coughing, and chest tightness. Asthma can be mild, moderate, or severe and may flare up due to triggers such as allergens, infections, or exercise.
+
+
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

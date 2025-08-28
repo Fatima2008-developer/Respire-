@@ -1,0 +1,79 @@
+﻿<Page x:Class="Respire_.HistoPlasmosis"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="HistoPlasmosis">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+
+                <TextBlock Text="Human MetapneumoVirus (hMPV)" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-145,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+
+Human metapneumovirus (HMPV) is a virus that usually causes symptoms similar to the common cold. It often causes upper respiratory infections, but it can sometimes cause lower respiratory infections like pneumonia, asthma flare-ups or make chronic obstructive pulmonary disease (COPD) worse. HMPV infections are more common in the winter and early spring.
+<LineBreak/>
+Most people get HMPV before they turn 5. You can get HMPV again, but symptoms are usually mild after your first infection.
+
+<LineBreak/>
+Is human metapneumovirus just a cold?<LineBreak/>
+Human metapneumovirus most often causes symptoms similar to a cold, but some people can get very sick. You’re more likely to get severely sick the first time you get HMPV, which is why young kids have a greater risk for serious illness. You get some protection (immunity) from your first infection and then are more likely to have mild, cold-like symptoms if you get another HMPV infection. Adults over 65 and people with breathing problems or a weakened immune system may also get severe symptoms.
+<LineBreak/>
+How common is human metapneumovirus?<LineBreak/>
+Researchers estimate that about 10% to 12% of respiratory illnesses in children are caused by HMPV. Most cases are mild, 
+                    but about 5% to 16% of children will develop a lower respiratory tract infection like pneumonia.<LineBreak/>
+
+HMPV spreads through direct contact with someone who has it or from touching things contaminated with the virus. For instance:<LineBreak/>
+
+Coughing and sneezing.<LineBreak/>
+Shaking hands, hugging or kissing.<LineBreak/>
+Touching surfaces or objects like phones, door handles, keyboards or toys.<LineBreak/>
+
+
+Anyone can get HMPV, but you’re at a higher risk for severe illness if you:
+
+Are younger than 5 (especially premature infants) or older than 65.<LineBreak/>
+Have a weakened immune system (from conditions like HIV, cancer or autoimmune disorders, or from medications that suppress your immune system).
+Have asthma or COPD.
+
+
+
+<LineBreak/>
+
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+                    
+                    
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" />
+        
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" />
+
+        
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" />
+
+
+
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" />
+
+
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" />
+
+                </TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+</Page>

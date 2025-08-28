@@ -1,0 +1,116 @@
+﻿<Page x:Class="Respire_.Bronchiolitis_Ob"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Bronchiolitis_Ob">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Bronchitis" Style="{DynamicResource textblock}" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+                    
+Bronchitis is an inflammation of the bronchial tubes, the airways in your lungs that carry air to and from your lungs.
+                    This inflammation causes a cough, often with mucus production, and can be either acute (short-term) 
+                    or chronic (long-term).<LineBreak/> 
+Types of Bronchitis:<LineBreak/>
+Acute Bronchitis:
+Typically caused by a viral infection, like a cold or flu, and usually resolves on its own within a few weeks. <LineBreak/>
+Chronic Bronchitis:
+A long-term condition, often linked to smoking or exposure to irritants, that involves ongoing inflammation and
+                    mucus production in the airways.  part of Chronic Obstructive Pulmonary Disease (COPD)<LineBreak/>
+
+        <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+                    
+Acute Bronchitis: Primarily caused by viral infections, but can also be caused by bacteria. <LineBreak/>
+Chronic Bronchitis: Most commonly caused by smoking, but can also result from long-term exposure to air 
+                    pollution, dust, fumes, or other irritants. <LineBreak/>
+
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+The lining of the bronchi becomes  inflamed<LineBreak/>
+This causes excess mucus production<LineBreak/>
+ The body tries to clear it by coughing<LineBreak/>
+ In acute bronchitis, this is usually due to a virus or bacteria<LineBreak/>
+ In chronic bronchitis, it's due to long-term exposure to irritants like smoke or pollution<LineBreak/>
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Acute Bronchitis:<LineBreak/>
+
+Dry or wet cough (often lasting 1–3 weeks)<LineBreak/>
+Sore throat<LineBreak/>
+                    Mild fever and chills<LineBreak/>
+                    Chest discomfort or tightness<LineBreak/>
+                    Fatigue<LineBreak/>
+                    Wheezing<LineBreak/>
+
+Chronic Bronchitis:<LineBreak/>
+
+Daily cough with thick sputum (for at least 3 months in 2 consecutive years)<LineBreak/>
+ Breathlessness<LineBreak/>
+Recurrent chest infections<LineBreak/>
+ Wheezing<LineBreak/>
+Fatigue<LineBreak/>
+
+        <TextBlock Text="Medical Treatments" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+For Acute Bronchitis:<LineBreak/>
+
+ Rest and hydration<LineBreak/>
+Cough suppressants (for dry cough) or expectorants (for wet cough)<LineBreak/>
+Paracetamol or ibuprofen for pain and fever<LineBreak/>
+Bronchodilators if wheezing is present<LineBreak/>
+Antibiotics only if bacterial (most cases are viral)<LineBreak/>
+
+For Chronic Bronchitis:<LineBreak/>
+
+Inhalers (bronchodilators, corticosteroids)<LineBreak/>
+Pulmonary rehabilitation<LineBreak/>
+Mucolytics (to thin mucus)<LineBreak/>
+Flu and pneumonia vaccines<LineBreak/>
+Smoking cessation is crucial<LineBreak/>
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Honey + lemon in warm water – soothes the throat and suppresses cough<LineBreak/>
+Ginger tea – natural anti-inflammatory<LineBreak/>
+Garlic – helps fight infection<LineBreak/>
+Thyme– can help loosen mucus<LineBreak/>
+Eucalyptus steam inhalation – opens airways and clears mucus<LineBreak/>
+Licorice root tea – soothes irritated bronchial linings<LineBreak/>
+Black seed oil<LineBreak/>
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+        
+
+ Don’t smoke (or stay away from smokers)<LineBreak/>
+ Wash hands frequently to avoid viral infections<LineBreak/>
+ Keep your home well-ventilated and dust-free<LineBreak/>
+ Get flu and pneumonia vaccines<LineBreak/>
+ Use a face mask in polluted or dusty environments<LineBreak/>
+ Strengthen immunity with proper rest and nutrition<LineBreak/>
+
+ Summary<LineBreak/>
+
+Bronchitis is the inflammation of the airways in the lungs, often caused by infections or long-term irritation.
+Acute bronchitis is short-term and usually viral.
+Chronic bronchitis is long-term and often linked to smoking.
+ Treatment includes cough medicine, inhalers, and rest. Herbal teas, steam, and lifestyle changes can help ease symptoms and prevent recurrence.
+
+                    
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+</Page>

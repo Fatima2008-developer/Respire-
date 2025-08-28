@@ -1,0 +1,128 @@
+﻿<Page x:Class="Respire_.Alveolitis"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Alveolitis">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+                <TextBlock Text="Alveolitis (Pulmonary Alveolitis)" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+                    
+
+Alveolitis is the inflammation of the alveoli — the tiny air sacs in the lungs where gas exchange occurs. 
+                    It can be acute or chronic, and it is usually part of other lung diseases such as:<LineBreak/>
+
+Hypersensitivity pneumonitis(allergic alveolitis)<LineBreak/>
+Interstitial lung diseases<LineBreak/>
+Autoimmune diseases (like rheumatoid arthritis or lupus)<LineBreak/>
+Infections<LineBreak/>
+Toxic exposures (e.g. inhaling fumes, dust, or certain drugs)<LineBreak/>
+
+If left untreated, alveolitis can lead to fibrosis (scarring) and permanent damage to the lung structure.<LineBreak/>
+
+
+
+        <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    
+Inhaling dust,<LineBreak/>
+                    mold, or other organic particles (like those found in bird droppings or decaying vegetation) can trigger
+                    an immune response in the lungs, causing inflammation of the alveoli. <LineBreak/>
+
+Types Include<LineBreak/>
+Acute: Characterized by fever, cough, and shortness of breath that appear shortly after exposure.<LineBreak/>
+Chronic: Develops over time with repeated exposure, leading to lung damage and scarring. <LineBreak/>
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+                    
+                   
+Alveoli are responsible for oxygen and carbon dioxide exchange in the lungs.<LineBreak/>
+ When irritated by allergens, toxins, infections, or autoimmune responses, the alveoli become inflamed.<LineBreak/>
+ This leads to:<LineBreak/>
+
+ Swelling of the alveolar walls<LineBreak/>
+                   
+  Infiltration of immune cells<LineBreak/>
+  Fluid or immune cell build-up inside alveoli<LineBreak/>
+If inflammation continues:
+
+  Scarring (fibrosis) replaces the soft, elastic alveolar tissue,
+  This results in stiff lungs and poor gas exchange<LineBreak/>
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+ Shortness of breath (especially on exertion)<LineBreak/>
+ Dry cough (non-productive)<LineBreak/>
+ Fatigue or weakness<LineBreak/>
+ Chest discomfort<LineBreak/>
+ Fever (if infection-related)<LineBreak/>
+ Weight loss (in chronic cases)<LineBreak/>
+ Clubbing of fingers (in advanced disease)<LineBreak/>
+
+
+
+        <TextBlock Text="Complications" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+ 
+Pulmonary fibrosis<LineBreak/>
+Chronic respiratory failure<LineBreak/>
+Hypoxemia<LineBreak/>
+Cor pulmonale (right heart strain)<LineBreak/>
+Death, if severe and untreated<LineBreak/>
+
+        <TextBlock Text="Medical Treatments" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                   
+Treatment depends on the cause of alveolitis:<LineBreak/>
+
+Corticosteroids,(e.g., prednisone) — reduce inflammation<LineBreak/>
+Immunosuppressive drugs (e.g., azathioprine, methotrexate)<LineBreak/>
+Antibiotics or antivirals (if infection is involved)<LineBreak/>
+Oxygen therapy<LineBreak/>
+Pulmonary rehabilitation<LineBreak/>
+Avoidance of triggering substances (mold, dust, animal proteins)<LineBreak/>
+ In extreme cases:Lung transplant<LineBreak/>
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+                    
+Herbal remedies may support lung health and reduce inflammation, but cannot reverse fibrosis or replace medical therapy.<LineBreak/>
+
+Turmeric + black pepper: Anti-inflammatory and antioxidant<LineBreak/>
+Ginger tea: Reduces lung inflammation and clears airways<LineBreak/>
+Green tea: Contains antioxidants that support lung tissue<LineBreak/>
+Licorice root (use with caution): Soothes respiratory tract<LineBreak/>
+Steam inhalation with eucalyptus or thyme oil <LineBreak/>
+Moringa leaf: Rich in anti-inflammatory compounds<LineBreak/>
+
+Always consult a professional if autoimmunity or toxicity is suspected.<LineBreak/>
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+ Avoid exposure to dust, mold, animal proteins, or chemicals<LineBreak/>
+ Use a face mask or respirator when in dusty/dirty environments<LineBreak/>
+ Maintain good air quality at home (HEPA filters, ventilation)<LineBreak/>
+Avoid smoking and secondhand smoke <LineBreak/>
+Stay hydrated<LineBreak/>
+ Do regular light exercise to strengthen lungs<LineBreak/>
+Manage autoimmune diseases properly<LineBreak/>
+
+ Summary:<LineBreak/>
+
+Alveolitis is the inflammation of the tiny air sacs (alveoli) in the lungs,
+                    usually due to allergies, infections, autoimmune reactions, or toxins.
+                    If not treated, it can cause permanent lung scarring (fibrosis). Managed with steroids, 
+                    oxygen, and avoiding triggers, while herbs may support inflammation control.
+
+
+
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

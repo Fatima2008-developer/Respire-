@@ -1,0 +1,116 @@
+﻿<Page x:Class="Respire_.eeosinophil_p"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="eeosinophil_p">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+
+                <TextBlock Text="Eosinophilic Pneumonia" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-145,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+
+        Eosinophilic pneumonia is a condition where eosinophils — a type of white blood cell involved in allergic reactions and parasite defense — build up in the lungs, causing inflammation and damage.
+
+It can be acute (sudden and severe) or chronic (slow and long-lasting), and it’s not caused by infection, but by the body's 
+                    own immune response.<LineBreak/>
+
+
+        <TextBlock Text="Pathophysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                                    
+Eosinophils normally protect the body, but in eosinophilic pneumonia:<LineBreak/>
+
+   They enter lung tissue in excess<LineBreak/>
+   They release toxic substances that cause inflammation<LineBreak/>
+   This damages the alveoli (air sacs), making it hard to breathe<LineBreak/>
+  Lungs may fill with fluid and inflammatory cells<LineBreak/>
+
+This leads to poor oxygen exchange and breathing difficulty.<LineBreak/>
+                 
+        <TextBlock Text="Causes And Risk Factors" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+              
+There are two types:<LineBreak/>
+
+Acute Eosinophilic Pneumonia (AEP):<LineBreak/>
+
+ Sudden onset, often requiring hospitalization<LineBreak/>
+Triggers:<LineBreak/>
+
+   Smoking or exposure to smoke (even new smokers)<LineBreak/>
+   Dust or fumes<LineBreak/>
+   Some medications<LineBreak/>
+   Infections (rarely)<LineBreak/>
+
+Chronic Eosinophilic Pneumonia (CEP):<LineBreak/>
+ Slower onset over weeks/months<LineBreak/>
+ Often affects people with asthma or allergies<LineBreak/>
+Triggers:<LineBreak/>
+
+   Autoimmune conditions<LineBreak/>
+   Unknown causes<LineBreak/>
+   Sometimes drugs or parasites<LineBreak/>
+
+     <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                 Shortness of breath<LineBreak/>
+Cough (often dry, or sometimes with mucus<LineBreak/>
+Fever, chills, and night sweats<LineBreak/>
+Fatigue and weakness<LineBreak/>
+Chest pain or tightness<LineBreak/>
+ May be triggered by parasites, medications, or unknown allergens<LineBreak/>
+Wheezing and rapid breathing<LineBreak/>                 
+                
+     <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+ 
+                 The main treatment is corticosteroids to stop the inflammation:<LineBreak/>
+
+Prednisone or other corticosteroids – rapid improvement<LineBreak/>
+Oxygen therapy – if needed<LineBreak/>
+Treat underlying cause – e.g., parasites or drugs<LineBreak/>
+Hospital admission in severe or acute cases<LineBreak/>
+Chest X-rays and blood tests show eosinophils and lung shadowing<LineBreak/>
+
+ Most people improve within days with treatment, but relapses are possible in chronic cases.<LineBreak/>
+                               
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+  Not a replacement for steroids. Supportive remedies may include:<LineBreak/>
+
+Ginger + turmeric tea – anti-inflammatory<LineBreak/>
+Bitter leaf juice – traditional immunity support<LineBreak/>
+Garlic + honey – for post-recovery lung strength<LineBreak/>
+Vitamin C-rich fruits – support immune repair<LineBreak/>
+Breathing exercises – during recovery phase<LineBreak/>
+                  
+     <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                 
+Avoid smoking or secondhand smoke<LineBreak/>
+Avoid chemical fumes, dust, and pollutants<LineBreak/>
+Be cautious with medications that may trigger reactions<LineBreak/>
+Treat parasite infections early if exposed (travel history)<LineBreak/>
+ If you have asthma or allergies, manage them well<LineBreak/>
+ Follow up regularly if you’ve had CEP before<LineBreak/>
+
+ Summary<LineBreak/>
+
+Eosinophilic pneumonia is a rare lung condition where immune cells called eosinophils collect in the lungs, causing
+                    inflammation and breathing problems.
+ It may be acute or chronic, and treatment with steroids often leads to fast improvement.
+
+
+                 
+
+      </TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

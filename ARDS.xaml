@@ -1,0 +1,130 @@
+﻿<Page x:Class="Respire_.ARDS"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="ARDS">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+                <TextBlock Text="Acute Respiratory Distress Syndrome(ARDS)" Style="{DynamicResource textblock}" FontSize="35" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,-140,50,50"
+                        Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+                    
+                    Acute Respiratory Distress Syndrome (ARDS) is a severe lung condition characterized by 
+                    fluid buildup in the lungs' air sacs, preventing enough oxygen from entering the bloodstream.
+                    This leads to dangerously low blood oxygen levels, a condition known as hypoxia, and makes it
+                    difficult for the body to get the oxygen it needs. ARDS is a life-threatening form of acute lung 
+                    injury that can develop rapidly, often in individuals already ill from another condition or injury. 
+Key aspects of ARDS:
+Fluid Buildup:
+Fluid leaks into the tiny air sacs (alveoli) in the lungs, disrupting the normal oxygen and carbon dioxide exchange. 
+Hypoxia:
+The primary issue is low blood oxygen levels due to the impaired lung function. 
+Rapid Onset:
+ARDS can develop quickly, sometimes within hours or a few days of an inciting event, such as infection, trauma, or aspiration. 
+Serious Condition:
+It's a life-threatening condition requiring intensive medical care, often including mechanical ventilation. 
+Underlying Conditions:
+ARDS usually develops as a complication of another illness or injury, not as a primary disease.<LineBreak/>
+
+                <TextBlock Text="Causes of ARDS" Style="{DynamicResource textblock}" FontSize="35"/><LineBreak/>
+               
+Infections: Pneumonia, sepsis.<LineBreak/>
+Trauma: Major injuries, especially chest injuries.<LineBreak/>
+Aspiration: Breathing in vomit or other substances.<LineBreak/>
+Inhaled toxins: Chemicals or smoke.<LineBreak/>
+Severe illness: Pancreatitis, severe burns.<LineBreak/>
+                    
+                    
+                <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="35"/><LineBreak/>
+
+In ARDS, a triggering event (like infection or injury) causes the immune system to release inflammatory chemicals.
+                    These chemicals damage the alveolar-capillary barrier, leading to:<LineBreak/>
+
+Leakage of protein-rich fluid into alveoli<LineBreak/>
+                     Collapse of alveoli (due to loss of surfactant)<LineBreak/>
+*Impaired gas exchange (oxygen can’t get in, CO₂ can't get out)<LineBreak/>
+                    Result: Hypoxemia and stiff lungs (low compliance)<LineBreak/>
+
+This causes severe respiratory failure if not managed promptly.<LineBreak/>
+                   
+                  
+                <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="35"/><LineBreak/>
+
+
+ Severe shortness of breath <LineBreak/>
+                    Rapid breathing (tachypnea)<LineBreak/>
+                    Hypoxia (low oxygen levels)<LineBreak/>
+                    Cyanosis (bluish skin/lips)<LineBreak/>
+                    Confusion, fatigue<LineBreak/>
+                    May require mechanical ventilation (life support)<LineBreak/>
+Fast heart rate: The heart beats faster to try and circulate oxygen more efficiently. <LineBreak/>
+Cough: Often produces phlegm. <LineBreak/> 
+Crackling or bubbling sounds in the lungs: Heard with a stethoscope. <LineBreak/>
+                <TextBlock Text="Complications" Style="{DynamicResource textblock}" FontSize="35"/><LineBreak/>
+
+ Respiratory failure<LineBreak/>
+ Multiple organ failure<LineBreak/>
+ Death (high mortality rate if untreated)<LineBreak/>
+                    
+                <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="35"/><LineBreak/>
+
+ARDS is a medical emergency and treatment is done in the ICU.
+<LineBreak/>
+                    Oxygen therapy (nasal cannula, face mask, or ventilator)<LineBreak/>
+                    Mechanical ventilation (with low tidal volumes)<LineBreak/>
+                    Prone positioning(lying face down to improve oxygenation)<LineBreak/>
+                    Treat the underlying cause (e.g., sepsis, pneumonia)<LineBreak/>
+                    IV fluids (carefully balanced)<LineBreak/>
+                    Medications: antibiotics, anti-inflammatory drugs, sedatives if intubated<LineBreak/>
+
+Treating the underlying cause: Addressing the illness or injury that triggered ARDS.<LineBreak/>
+                    
+                    
+                    
+                <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="35"/><LineBreak/>
+
+ARDS cannot be treated at home or with herbs — it is a critical emergency.<LineBreak/>
+
+However, for prevention of lung damage and infections
+                    (which can lead to ARDS), some traditional remedies may support respiratory health:<LineBreak/>
+                    Eucalyptus leaf And steam inhalation : Opens airways and fights infection<LineBreak/>
+Ginger garlic tea: Anti-inflammatory, helps immunity<LineBreak/>
+                    Turmeric with milk (golden milk): Natural anti-inflammatory<LineBreak/>
+                    Neem: Used traditionally for infections (limited scientific evidence)<LineBreak/>
+                    These are preventive/supportive but not substitutes for hospital treatment.
+<LineBreak/>
+
+                    
+                <TextBlock Text="Home/Prevention Tips" Style="{DynamicResource textblock}" FontSize="35"/><LineBreak/>
+To reduce the risk of developing ARDS:
+
+Prevent lung infections: Take vaccines (flu, COVID, pneumonia)<LineBreak/>
+Avoid smoke, pollution, and toxic fumes<LineBreak/>
+Treat infections early (fever, cough, chest pain)<LineBreak/>
+Avoid alcohol abuse(can increase ARDS risk)<LineBreak/>
+ Practice hygiene and respiratory protection (especially during outbreaks)<LineBreak/>-
+
+Summary:<LineBreak/>
+
+ ARDS is a deadly lung condition caused by fluid-filled,
+                    inflamed alveoli, usually due to infections, trauma, or critical illness. It requires
+                    ICU-level care and often a ventilator. Prevention focuses on avoiding infection
+                    and protecting the lungs.
+
+
+                </TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

@@ -1,0 +1,100 @@
+﻿<Page x:Class="Respire_.Cryptogenic"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Cryptogenic">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Cryptogenic Organizing Pneumonia (COP)" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-170,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+
+        Cryptogenic organizing pneumonia (COP), previously known as bronchiolitis obliterans organizing pneumonia (BOOP), is a 
+                    rare lung disease characterized by inflammation and scarring of the small airways (bronchioles) and air sacs
+                    (alveoli). The term "cryptogenic" means the cause is unknown, making it an idiopathic condition. COP is not 
+                    an infection, but rather a process where inflammatory tissue obstructs these lung structures, potentially 
+                    leading to respiratory issues. 
+Here's a more detailed explanation:<LineBreak/>
+What it is:<LineBreak/>
+COP is a type of interstitial lung disease where the lung's air passages and air sacs become inflamed and
+                    filled with granulation tissue, obstructing airflow. <LineBreak/>
+Etiology:
+The term "cryptogenic" signifies that the cause of COP is unknown in most cases, though some potential associations with 
+                    factors like radiation therapy, certain chemicals, post-respiratory infections, and medications have
+                    been noted.<LineBreak/> 
+
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+The small airways and alveoli (air sacs) get filled with fibrous tissue and inflammation<LineBreak/>
+
+                    This blocks air exchange and reduces oxygen absorption<LineBreak/>
+ Unlike infectious pneumonia, this is caused by abnormal immune or repair responses in the lungs<LineBreak/>
+ Over time, it may resolve, recur, or progress if untreated<LineBreak/>
+
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+Progressive shortness of breath (especially with activity)<LineBreak/>
+                    Dry cough<LineBreak/>
+                    Mild fever<LineBreak/>
+                   Fatigue and weight loss<LineBreak/>
+                    Symptoms may come on slowly (weeks to months)<LineBreak/>
+ May resemble chronic pneumonia on chest X-ray<LineBreak/>
+
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Treatment is usually very effective if caught early.<LineBreak/>
+                   Corticosteroids (like prednisone) – reduce inflammation and are the main treatment<LineBreak/>
+                    Immunosuppressants – for steroid-resistant cases (e.g., azathioprine, cyclophosphamide)<LineBreak/>
+Regular follow-up imaging – to track recovery<LineBreak/>
+Antibiotics – not effective, since it’s not infectious<LineBreak/>
+                    Oxygen therapy – if oxygen levels drop<LineBreak/>
+
+Most people improve with treatment, but relapses can happen and require further medication.<LineBreak/>
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+These cannot cure COP, but may help with comfort and lung support:<LineBreak/>
+
+Ginger + turmeric tea – natural anti-inflammatory<LineBreak/>
+Steam inhalation with scent leaf or eucalyptus<LineBreak/>
+Honey with garlic or lemon – soothes cough<LineBreak/>
+Breathing exercises – help lung recovery<LineBreak/>
+Hydration – keeps mucus thin<LineBreak/>
+Vitamin C-rich foods – boost immune response<LineBreak/>
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+ Avoid stress and support the immune system<LineBreak/>
+                    Keep environment free of dust and allergens<LineBreak/>
+ Use humidifiers to ease breathing<LineBreak/>
+ Follow up regularly with your doctor<LineBreak/>
+                     Eat nutrient-rich foods for healing and lung strength<LineBreak/>
+ Take steroids exactly as prescribed, do not stop suddenly<LineBreak/>
+                    
+                  Summary<LineBreak/>
+                    
+                    Cryptogenic Organizing Pneumonia (COP) is a non-infectious lung disease where small
+                    airways are blocked by inflammation and scar tissue.
+ It causes shortness of breath, dry cough, and fatigue.
+ Treatment with corticosteroids is often effective, but relapses can occur.
+
+
+
+
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

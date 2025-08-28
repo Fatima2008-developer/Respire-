@@ -1,0 +1,199 @@
+﻿<Page x:Class="Respire_.EnteroViruses"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="EnteroViruses">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+
+                <TextBlock Text="EnteroViruses" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-145,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+
+
+Enteroviruses are a group of RNA viruses that typically infect the gastrointestinal tract, but they can also spread to
+                    other organs — including the lungs, brain, and heart.
+
+Some strains (especially Enterovirus D68) are known to cause respiratory illnesses, ranging from mild cold-like symptoms
+                    to severe breathing problems, especially in children and people with asthma.<LineBreak/>
+
+
+        <TextBlock Text="Pathophysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    Enteroviruses spread through:<LineBreak/>
+                    Direct contact with infected secretions (saliva, mucus, stool)<LineBreak/>
+ Airborne droplets (coughing, sneezing)<LineBreak/>
+                    Contaminated surfaces or water<LineBreak/>
+
+Once inside the body, they replicate in the intestines or throat, and may:<LineBreak/>
+                    Cause mild respiratory illness<LineBreak/>
+  Trigger asthma attacks<LineBreak/>
+   In rare cases, invade the central nervous system or heart<LineBreak/>
+
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    (Respiratory Focus):<LineBreak/>
+Runny or stuffy nose<LineBreak/>
+Shortness of breath (especially in children)<LineBreak/>
+Cough and wheezing<LineBreak/>
+Fever, chills<LineBreak/>
+Body aches and fatigue<LineBreak/>
+ Sometimes sore throat, vomiting, or diarrhea<LineBreak/>
+
+        <TextBlock Text="Severe Complications" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+(rare but possible):<LineBreak/>
+
+Viral pneumonia<LineBreak/>
+Acute flaccid myelitis (AFM) – rare, polio-like weakness<LineBreak/>
+Viral myocarditis – inflammation of the heart muscle<LineBreak/>
+
+        <TextBlock Text="Common Respiratory Types" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+Enterovirus D68 (EV-D68) – causes asthma-like illness in kids<LineBreak/>
+Coxsackieviruses – can cause sore throat and chest pain<LineBreak/>
+Echoviruses – milder symptoms<LineBreak/>
+Poliovirus – an enterovirus that targets the nervous system (rare now, due to vaccines)<LineBreak/>
+
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+There is no specific antiviral cure, so treatment is supportive:<LineBreak/>
+
+Fever reducers – acetaminophen/paracetamol<LineBreak/>
+Hydration – prevent dehydration<LineBreak/>
+Bronchodilators – if there's wheezing or asthma attacks<LineBreak/>
+Rest and supportive care<LineBreak/>
+Hospital care – in severe cases (e.g., EV-D68 outbreaks)<LineBreak/>
+
+Doctors may test throat swabs, stool, or blood to confirm the virus.<LineBreak/>
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+These do not cure the virus but help with symptom relief:<LineBreak/>
+
+Lemon + honey + ginger tea – soothes throat, reduces inflammation<LineBreak/>
+Neem leaf water – traditional antiviral use<LineBreak/>
+Garlic steam or syrup – for chest relief<LineBreak/>
+Warm water + honey – for dry cough<LineBreak/>
+Pepper soup or herb broth – for congestion relief<LineBreak/>
+Vitamin C-rich fruits – boost immune defense<LineBreak/>
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Wash hands regularly with soap<LineBreak/>
+Avoid close contact with sick people<LineBreak/>
+Disinfect surfaces often<LineBreak/>
+Don’t share utensils or cups<LineBreak/>
+Keep kids with asthma away from viral outbreaks<LineBreak/>
+Ensure polio vaccination is up to date
+<LineBreak/>
+ Summary<LineBreak/>
+
+Enteroviruses are a group of viruses that commonly affect the gut, but some (like EV-D68) can cause respiratory infections, especially in children.
+ Symptoms range from mild cold-like illness to severe asthma-like attacks.
+ Treatment is supportive, focusing on rest, fluids, and symptom relief.
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+
+
+
+        <TextBlock Text="Asbestosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+</Page>

@@ -1,0 +1,102 @@
+﻿<Page x:Class="Respire_.Covid"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Covid">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Corona Virus (Covid-19)" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+
+                    
+COVID-19 is a contagious respiratory illness caused by a virus called SARS-CoV-2 (a novel coronavirus).
+It first emerged in late 2019 in China and quickly spread worldwide, causing a global pandemic.
+
+COVID-19 mainly affects the lungs and immune system, and can range from mild symptoms to severe pneumonia and even 
+                    death, especially in vulnerable people.<LineBreak/>
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+ The virus enters the body through the nose, mouth, or eyes, often through respiratory droplets<LineBreak/>
+ It infects the cells in the respiratory tract, especially those in the lungs<LineBreak/>
+ The virus multiplies, causing:<LineBreak/>
+
+  Inflammation<LineBreak/>
+   Difficulty breathing<LineBreak/>
+  In some cases, an overreaction of the immune system(cytokine storm)<LineBreak/>
+
+The virus spreads easily from person to person, especially in crowded, poorly ventilated areas.<LineBreak/>
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+Symptoms vary from mild to severe, or even Common signs include:<LineBreak/>
+
+Fever or chills<LineBreak/>
+Cough and shortness of breath<LineBreak/>
+Fatigue, body aches<LineBreak/>
+Sore throat, runny nose<LineBreak/>
+Loss of smell or taste(very common in early strains)<LineBreak/>
+Headache<LineBreak/>
+Nausea, diarrhea (in some cases)<LineBreak/>
+ In severe cases: pneumonia, blood clots, respiratory failure<LineBreak/>
+
+Long-term complications can occur, called Long COVID, with persistent symptoms like fatigue, brain fog, and breathing issues.<LineBreak/>
+
+                    
+      <TextBlock Text="Medical Treatments" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Most mild cases can be treated at home, but moderate to severe cases require medical care.<LineBreak/>
+
+Antiviral medications (e.g., Paxlovid, Remdesivir)<LineBreak/>
+Fever reducers – paracetamol/acetaminophen<LineBreak/>
+Oxygen therapy – for severe breathing difficulty<LineBreak/>
+Hospitalization and ventilation – in critical cases<LineBreak/>
+Steroids (e.g., dexamethasone) – to reduce inflammation<LineBreak/>
+Monoclonal antibodies (in special cases)<LineBreak/>
+
+Most people recover within 2–6 weeks. Vaccines and boosters help prevent severe illness.<LineBreak/>
+
+                    
+      <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+         
+These do not cure the virus, but may support the immune system and relieve symptoms:<LineBreak/>
+
+Steam inhalation with eucalyptus, scent leaf, or ginger<LineBreak/>
+Ginger + turmeric + lemon tea – reduces inflammation<LineBreak/>
+Honey + garlic syrup – helps sore throat and immunity<LineBreak/>
+Neem (dogonyaro) tea – immune booster (used in Nigeria)<LineBreak/>
+Garlic + onion soup – used for chest relief<LineBreak/>
+Stay hydrated – keeps mucus thin and lungs moist<LineBreak/>
+
+                  
+                    <TextBlock Text="Summary" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    
+Wear a mask in crowded places<LineBreak/>
+Wash hands regularly with soap<LineBreak/>
+Keep physical distance from sick people<LineBreak/>
+Ensure good ventilation in homes and gatherings<LineBreak/>
+Get vaccinated and boosted<LineBreak/>
+ Disinfect surfaces and shared objects<LineBreak/>
+ Stay home if you feel unwell to protect others<LineBreak/>
+Summary<LineBreak/>
+
+COVID-19 is a viral respiratory illness caused by SARS-CoV-2, which spreads easily through droplets and affects the lungs and immune system.
+It ranges from mild to life-threatening. Treatment includes antivirals, oxygen, and supportive care, while vaccination and hygiene are the best tools for prevention.
+        
+        </TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

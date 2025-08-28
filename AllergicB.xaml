@@ -1,0 +1,93 @@
+﻿<Page x:Class="Respire_.AllergicB"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AllergicB">
+
+    <Grid Background="{DynamicResource BackGround}">
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+                <TextBlock Text="Allergic Bronchitis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+Allergic bronchitis is a respiratory condition where the airways (bronchial tubes) become inflamed due to an allergic reaction to 
+                    substances like pollen, dust, or pet dander. This inflammation leads to increased mucus production and a
+                    persistent cough, sometimes accompanied by wheezing and chest tightness. Allergic bronchitis can be acute
+                    (short-term) or chronic (long-term). <LineBreak/>
+
+                               
+        <TextBlock Text="Pathophysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+Allergens enter the airways.<LineBreak/>
+ The immune system overreacts, releasing histamine and inflammatory chemicals.<LineBreak/>
+ This leads to swelling and excess mucus production in the bronchial tubes.<LineBreak/>
+ Airways narrow, making breathing difficult.<LineBreak/>
+
+                    
+Types of Allergic Bronchitis:<LineBreak/>
+Acute: A short-term illness, usually resolving within a few weeks. <LineBreak/>
+Chronic: A long-term condition where symptoms last for months or years, often recurring.<LineBreak/> 
+                    
+        <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    Causes include:<LineBreak/>
+                     Exposure to dust, mold, pollen, smoke, fumes<LineBreak/>
+ Family history of asthma, allergies, or atopy<LineBreak/>
+ Living in polluted areas<LineBreak/>
+ Having asthma or allergic rhinitis<LineBreak/>
+                    Risk Factors:<LineBreak/>
+Asthma, allergies, exposure to irritants (like smoke, pollution, or occupational hazards), and living in areas with poor air quality. 
+<LineBreak/>
+                    
+ Effects on the Body:<LineBreak/>
+
+ Airways remain inflamed and hypersensitive<LineBreak/>
+ May worsen into chronic obstructive pulmonary disease (COPD) if untreated<LineBreak/>
+ Triggers asthma-like attacks in some patients<LineBreak/>
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+Persistent cough (worse at night or early morning)<LineBreak/>
+Wheezing (whistling sound when breathing)<LineBreak/>
+Shortness of breath<LineBreak/>
+Chest tightness or pain<LineBreak/>
+Excess mucus (phlegm)<LineBreak/>
+
+Symptoms usually worsen when exposed to allergens.<LineBreak/>
+
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Avoid allergens (dust-proof bedding, air filters, avoid pets if allergic)<LineBreak/>
+Antihistamines (loratadine, cetirizine) – reduce allergic response<LineBreak/>
+Inhalers (bronchodilators) – open airways<LineBreak/>
+Corticosteroids (inhaled or oral) – reduce inflammation<LineBreak/>
+Allergy shots (immunotherapy) – for severe cases<LineBreak/>
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Honey + Ginger tea – soothes throat and reduces inflammation<LineBreak/>
+Turmeric milk (golden milk) – anti-inflammatory<LineBreak/>
+Steam inhalation with eucalyptus oil – clears mucus<LineBreak/>
+Peppermint tea – natural decongestant<LineBreak/>
+Licorice root tea – reduces airway irritation<LineBreak/>
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+ Use an air purifier indoors<LineBreak/>
+ Wash bedding in hot water weekly<LineBreak/>
+ Keep windows closed during pollen season<LineBreak/>
+ Wear a mask in dusty/polluted environments<LineBreak/>
+ Stay hydrated to thin mucus<LineBreak/>
+ Avoid smoking and secondhand smoke<LineBreak/>
+Summary:<LineBreak/>
+
+Allergic bronchitis is a type of chronic bronchitis that occurs when the bronchi (airways in the lungs) become inflamed due to an allergic reaction. Unlike infectious bronchitis caused by viruses or bacteria, allergic bronchitis is triggered by allergens such as pollen, dust mites, mold, pet dander, smoke, or certain chemicals.
+
+
+                </TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

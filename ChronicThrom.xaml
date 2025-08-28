@@ -1,0 +1,114 @@
+﻿<Page x:Class="Respire_.ChronicThrom"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="ChronicThrom">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Chronic Thromboembolic Pulmonary Hypertension(CTEPH)" Style="{DynamicResource textblock}" TextWrapping="Wrap"
+                           FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-175,50,50"
+              Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+
+                    
+Chronic thromboembolic pulmonary hypertension (CTEPH) is a rare but serious condition where blood clots in the lungs don't
+                    dissolve, leading to increased pressure in the pulmonary arteries and potentially causing right heart 
+                    
+                    failure. It's a type of pulmonary hypertension, specifically classified as Group 4 by the World 
+                    Health Organization. CTEPH develops after a pulmonary embolism (blood clot in the lungs) and can 
+                    significantly impact a person's quality of life and even lead to death if left untreated. 
+Here's a more detailed explanation:<LineBreak/>
+What it is:
+CTEPH is a form of pulmonary hypertension (high blood pressure in the arteries of the lungs) caused by blood
+                    clots that don't dissolve naturally in the lungs. <LineBreak/>
+How it develops:
+Following a pulmonary embolism (PE), the body typically breaks down the clots. However, in some cases,
+                    these clots can persist and become organize, forming scar-like tissue that obstructs
+                    blood flow in the pulmonary arteries. <LineBreak/>
+Consequences:<LineBreak/>
+This obstruction leads to increased pressure in the pulmonary arteries,
+                    forcing the right side of the heart to work harder to pump blood to the lungs.<LineBreak/> 
+
+This condition can mimic asthma or COPD and is often underdiagnosed.<LineBreak/>
+
+
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+                    
+Normally, when a blood clot travels to the lungs (pulmonary embolism), it dissolves with treatment<LineBreak/>
+ But in CTEPH, the clot becomes organized (hardened) and sticks to the pulmonary artery walls<LineBreak/>
+ These clots narrow or block blood flow, causing increased pressure in the pulmonary arteries<LineBreak/>
+ The right side of the heart must work harder to push blood through the lungs, which can lead to right heart failure<LineBreak/>
+                    
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+Shortness of breath, especially on exertion<LineBreak/>
+Fatigue and reduced exercise tolerance<LineBreak/>
+Chest pain or tightness<LineBreak/>
+Swelling in the legs or ankles<LineBreak/>
+Fainting (syncope), especially during activity<LineBreak/>
+Palpitations or fast heartbeat<LineBreak/>
+ May eventually lead to cor pulmonale (right-sided heart failure)<LineBreak/>
+
+      <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+                
+
+CTEPH is one of the few types of pulmonary hypertension that is potentially curable if caught early.<LineBreak/>
+
+Anticoagulants (blood thinners)– prevent more clots<LineBreak/>
+Pulmonary endarterectomy (PEA) – surgical removal of clots (gold standard treatment)<LineBreak/>
+Balloon pulmonary angioplasty (BPA) – for non-surgical patients<LineBreak/>
+Pulmonary hypertension medications, such as:<LineBreak/>
+
+  Riociguat (Adempas) – improves blood flow<LineBreak/>
+  Endothelin receptor antagonists<LineBreak/>
+  Phosphodiesterase inhibitors (like sildenafil)<LineBreak/>
+Oxygen therapy – for advanced cases<LineBreak/>
+Rehabilitation and monitored exercise<LineBreak/>
+
+      <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+These cannot treat or remove clots, but may support heart and lung health:<LineBreak/>
+
+Garlic + ginger tea – improves circulation<LineBreak/>
+Hibiscus tea (zobo) – may help lower blood pressure<LineBreak/>
+Steam therapy with mint or eucalyptus – may ease breathing<LineBreak/>
+Honey with lemon – soothing for chest discomfort<LineBreak/>
+Gentle breathing exercises – may help oxygenation<LineBreak/>
+
+Always pair with anticoagulants and doctor's supervision.<LineBreak/>
+
+
+                  
+                    <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                   
+
+Take blood thinners exactly as prescribed<LineBreak/>
+ Avoid sitting or lying in one place too long — move around regularly<LineBreak/>
+Stay away from infections that could worsen breathing<LineBreak/>
+Drink plenty of fluids unless restricted<LineBreak/>
+Reduce salt to prevent swelling<LineBreak/>
+ Use pillows to sleep slightly upright<LineBreak/>
+Routine follow-ups and echo/CT scans as advised<LineBreak/>
+
+ Summary<LineBreak/>
+
+CTEPH is a rare, serious condition where chronic blood clots block the lung arteries, causing high blood pressure in the lungs.
+ It leads to shortness of breath, swelling, and right heart strain, but can be treated with surgery or medication.
+ Early detection is life-saving, and combining medical and lifestyle care is essential.
+
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

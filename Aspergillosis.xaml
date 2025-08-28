@@ -1,0 +1,150 @@
+﻿<Page x:Class="Respire_.Aspergillosis"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Aspergillosis">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+                <TextBlock Text="Aspergillosis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+                    
+Aspergillosis is a group of diseases caused by the fungus Aspergillus, which is commonly found in the environment.
+                    Most people breathe in Aspergillus spores without getting sick, but in some individuals,
+                    particularly those with weakened immune systems, asthma, or other lung conditions, it can cause 
+                    various health problems. These problems range from allergic reactions to serious lung infections and,
+                    in rare cases, invasive disease that spreads to other organs. <LineBreak/>
+Types of Aspergillosis:<LineBreak/>
+Allergic Bronchopulmonary Aspergillosis (ABPA):
+An allergic reaction to Aspergillus, often affecting people with asthma or cystic fibrosis. <LineBreak/>
+Chronic Pulmonary Aspergillosis:
+A chronic lung infection that can cause cavities and scarring in the lungs. <LineBreak/>
+Invasive Aspergillosis:
+A severe, potentially life-threatening infection where the fungus spreads from the lungs to other parts of the body,
+                    including the brain, kidneys, or blood vessels. <LineBreak/>
+Aspergilloma:
+A fungal ball that can form in the lungs or sinuses, often in people with pre-existing lung conditions. <LineBreak/>
+
+
+        <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Inhalation of Aspergillus spores:<Run/>
+The fungus is commonly found in soil, decaying vegetation, and even indoors in damp areas.<LineBreak/> 
+Weakened immune systems:<Run/>
+Individuals with compromised immune systems, such as those undergoing chemotherapy or organ transplants, are more susceptible. <LineBreak/>
+Underlying lung conditions:<Run/>
+Asthma, cystic fibrosis, COPD, and other lung diseases can increase the risk. <LineBreak/>
+
+
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+ In healthy people, inhaled Aspergillus spores are cleared by the immune system.<LineBreak/>
+ In those with asthma, TB scars, or weakened immunity:<LineBreak/>
+
+  The fungus colonizes the lungs.<LineBreak/>
+   It may trigger allergic reactions (ABPA).<LineBreak/>
+  It may form a fungal ball (aspergilloma) inside lung cavities.<LineBreak/>
+  In severe cases (like in cancer or transplant patients), it invades blood vessels —
+                    leading to invasive aspergillosis, a life-threatening condition.<LineBreak/>
+
+The fungus thrives in damaged or weakened lung tissue and can cause chronic or progressive lung damage if untreated.<LineBreak/>
+
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Symptoms vary depending on the type of aspergillosis and the organs affected.<LineBreak/>
+ ABPA (Allergic Bronchopulmonary Aspergillosis):<LineBreak/>
+
+ Wheezing, asthma flare-ups<LineBreak/>
+ Brownish mucus plugs<LineBreak/>
+ Recurrent cough<LineBreak/>
+Fever (occasionally)<LineBreak/>
+
+Aspergilloma (Fungal Ball):<LineBreak/>
+
+ Chronic cough<LineBreak/>
+Coughing up blood (hemoptysis)<LineBreak/>
+Chest discomfort<LineBreak/>
+
+Invasive Aspergillosis:<LineBreak/>
+
+High fever<LineBreak/>
+Severe shortness of breath<LineBreak/>
+Chest pain<LineBreak/>
+Confusion (if it spreads to brain)<LineBreak/>
+Can lead to death in vulnerable patients<LineBreak/>
+
+
+        <TextBlock Text="Complications" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+ Lung bleeding (hemoptysis)<LineBreak/>
+ Respiratory failure<LineBreak/>
+ Disseminated infection (brain, kidneys, etc.)<LineBreak/>
+ Chronic lung fibrosis<LineBreak/>
+
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+
+Treatment depends on the type:<LineBreak/>
+
+Antifungal drugs:<LineBreak/>
+
+  Voriconazole (first-line for invasive)<LineBreak/>
+  Itraconazole (for ABPA and chronic forms)<LineBreak/>
+Corticosteroids (for ABPA to reduce inflammation)<LineBreak/>
+Surgery (in severe aspergilloma with bleeding)<LineBreak/>
+Bronchodilators (for asthma-like symptoms)<LineBreak/>
+In critical cases, ICU care and supportive treatment<LineBreak/>
+                    
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    Aspergillosis is a fungal infection, and herbal remedies cannot cure it — but may be used alongside treatment
+                    to support lung health and immunity:<LineBreak/>
+
+Garlic: Natural antifungal and immune booster<LineBreak/>
+Turmeric + Black Pepper: Curcumin fights inflammation and fungi<LineBreak/>
+Ginger tea: Reduces cough and inflammation<LineBreak/>
+Eucalyptus oil steam inhalation: Helps ease congestion<LineBreak/>
+Holy Basil (Tulsi): Traditionally used for lung infections<LineBreak/>
+
+ Must always use herbs with medical treatment — not as replacements.<LineBreak/>
+                    
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+ Avoid dusty environments, especially if immunocompromised<LineBreak/>
+ Use HEPA filters or masks during construction/cleaning<LineBreak/>
+ Clean air conditioners and humidifiers regularly<LineBreak/>
+ Avoid storing moldy food, soil, compost indoors<LineBreak/>
+ Manage asthma and lung conditions carefully<LineBreak/>
+ Strengthen immunity with balanced diet and rest<LineBreak/>
+
+
+
+Summary:<LineBreak/>
+
+Aspergillosis is a fungal lung infection caused by Aspergillus mold, which can trigger allergies,
+                    form fungal balls, or become life-threatening in weakened immune systems. 
+                    Treatment involves antifungal drugs, sometimes surgery, and lung support.
+                    Prevention focuses on avoiding mold exposure and maintaining immunity.
+
+
+
+
+
+
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+</Page>

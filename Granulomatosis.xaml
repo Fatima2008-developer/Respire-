@@ -1,0 +1,122 @@
+﻿<Page x:Class="Respire_.Granulomatosis"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Granulomatosis">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+
+                <TextBlock Text="Granulomatosis with polyangitis (GPA)" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click_1"
+                        
+                        VerticalAlignment="Top" Margin="5,-145,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+                    
+It was previously known as Wegener’s Granulomatosis.<LineBreak/>
+ 
+
+                    
+Granulomatosis, specifically Granulomatosis with polyangiitis (GPA), is a rare autoimmune disease characterized by inflammation
+                    of small blood vessels (vasculitis) and the formation of granulomas. It primarily affects the respiratory 
+                    tract (sinuses, lungs, and airways) and kidneys, but can impact other organs as well. The condition was previously known as Wegener's granulomatosis. 
+Here's a more detailed breakdown:<LineBreak/>
+Inflammation and Granulomas:
+GPA involves inflammation of blood vessels, causing them to narrow and potentially leading to reduced blood flow and tissue 
+                    damage. Granulomas, which are clusters of immune cells, can also form in affected tissues, further contributing
+                    to organ damage. <LineBreak/>
+Target Organs:
+While GPA can affect various organs, it frequently involves the sinuses, lungs, and kidneys. Other potential areas include the nose, throat, ears, skin, and nervous system. 
+<LineBreak/>
+        <TextBlock Text="Pathophysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    
+The immune system produces autoantibodies (ANCA – anti-neutrophil cytoplasmic antibodies).<LineBreak/>
+ These antibodies trigger white blood cells to attack blood vessel walls.<LineBreak/>
+ Blood flow is restricted, causing tissue damage in the nose, sinuses, lungs, and kidneys.<LineBreak/>
+ Over time, granulomas (clusters of inflammatory cells) form, leading to scarring and organ dysfunction.<LineBreak/>
+
+
+        <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+ Exact cause unknown (autoimmune in nature).<LineBreak/>
+ May be triggered by infections or environmental factors in genetically predisposed people.<LineBreak/>
+ Usually affects adults (40–60 years old).<LineBreak/>
+                    
+                    Effects on the Body<LineBreak/>
+
+Respiratory system: chronic sinusitis, lung nodules, coughing blood.<LineBreak/>
+Kidneys: glomerulonephritis → kidney failure if untreated.<LineBreak/>
+Nose/ear: cartilage damage → deformities.<LineBreak/>
+Skin: ulcers, rashes, necrosis.<LineBreak/>
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Respiratory symptoms (most common):<LineBreak/>
+
+ Chronic sinusitis (blocked/runny nose, pain)<LineBreak/>
+ Nosebleeds, nasal crusting, or saddle-nose deformity (collapsed nasal bridge)<LineBreak/>
+ Cough, sometimes with blood (hemoptysis)<LineBreak/>
+ Chest pain and shortness of breath<LineBreak/>
+
+Other systemic symptoms:<LineBreak/>
+
+ Fatigue, fever, weight loss<LineBreak/>
+ Joint pain and muscle aches<LineBreak/>
+ Skin rashes (purplish spots)<LineBreak/>
+ Kidney involvement → blood in urine, kidney failure in severe cases<LineBreak/>
+ Ear problems → hearing loss, ear pain<LineBreak/>
+
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Immunosuppressive drugs:<LineBreak/>
+
+  Corticosteroids (prednisone)<LineBreak/>
+   Cyclophosphamide or Rituximab (reduce immune attack)<LineBreak/>
+Plasma exchange (in severe kidney/lung cases).<LineBreak/>
+ Antibiotics (if infections worsen symptoms).<LineBreak/>
+ Long-term follow-up with rheumatologists and pulmonologists.<LineBreak/>
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+(For relief, not a cure)<LineBreak/>
+
+Turmeric (curcumin) → anti-inflammatory.<LineBreak/>
+Omega-3 rich foods (fish oil, flaxseed) → reduce inflammation.<LineBreak/>
+Ginger and garlic → mild immune support.<LineBreak/>
+Warm steam inhalation → relieve sinus congestion.<LineBreak/>
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+    
+
+ Avoid exposure to dust, chemicals, and smoke.<LineBreak/>
+ Stay away from infections (immune system is suppressed with treatment).<LineBreak/>
+ Maintain a healthy diet rich in antioxidants.<LineBreak/>
+ Stay hydrated to help kidneys function better.<LineBreak/>
+ Rest regularly to fight fatigue.<LineBreak/>
+ Regular check-ups to monitor kidney and lung function.<LineBreak/>
+
+                
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+       Summary:<LineBreak/>             
+                   
+Granulomatosis with Polyangiitis is a rare autoimmune disorder where the immune system mistakenly attacks the body’s blood vessels (vasculitis). This leads to inflammation and narrowing of small to medium-sized blood vessels, especially in the lungs, kidneys, and upper respiratory tract.
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+
+
+
+    </Grid>
+</Page>

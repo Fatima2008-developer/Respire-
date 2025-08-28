@@ -1,0 +1,102 @@
+﻿<Page x:Class="Respire_.Fibrosing_Alveolitis"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Fibrosing_Alveolitis">
+
+    <Grid>
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+
+                <TextBlock Text="Fibrosing Alveolitis" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-145,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+
+Fibrosing alveolitis, also known as cryptogenic fibrosing alveolitis (CFA) or idiopathic pulmonary fibrosis (IPF), is a progressive and ultimately fatal lung disease characterized by inflammation and scarring (fibrosis) of the lung tissue, specifically the alveoli and interstitium. This scarring makes it difficult for the lungs to transfer oxygen into the blood, leading to shortness of breath and other respiratory problems. 
+Key features of fibrosing alveolitis:<LineBreak/> 
+Progressive Lung Scarring:
+The primary feature is the formation of scar tissue (fibrosis) in the lungs, which thickens and stiffens the lung tissue. <LineBreak/>
+Alveoli and Interstitium Involvement:<LineBreak/>
+The disease primarily affects the alveoli (tiny air sacs where gas exchange occurs) and the interstitium
+                    (the space between the air sacs). <LineBreak/>
+
+
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+        
+In fibrosing alveolitis:<LineBreak/>
+
+ The alveoli and surrounding lung tissue become inflamed (alveolitis).<LineBreak/>
+ Over time, this inflammation leads to fibrosis — a thickening and scarring of lung tissue.<LineBreak/>
+ As fibrosis worsens, the lungs become stiff, making it difficult to breathe and for oxygen to pass into the blood.<LineBreak/>
+
+        <TextBlock Text="Causes And Risk Factors" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+        
+Unknown Cause (Idiopathic):<LineBreak/>
+In many cases, the exact cause of fibrosing alveolitis is unknown, leading to the term "idiopathic" or "cryptogenic". <LineBreak/>
+
+While the cause is often unknown (idiopathic), some cases may be linked to environmental exposures, autoimmune diseases
+                    (like rheumatoid arthritis), or genetic factors. <LineBreak/>
+Certain genetic mutations, particularly in genes related to telomeres (structures at the ends of chromosomes),
+                    have been associated with an increased risk of developing fibrosing alveolitis. <LineBreak/>
+Age is also risk factor, with the disease most often occurring in people between 50 and 70 years old.<LineBreak/> 
+                    Common Causes<LineBreak/>
+  Autoimmune diseases (e.g., rheumatoid arthritis, scleroderma).<LineBreak/>
+   Long-term exposure to dust (asbestos, silica).<LineBreak/>
+   Drug-induced (e.g., chemotherapy, amiodarone).<LineBreak/>
+   Chronic infections.<LineBreak/>
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                   
+Persistent dry cough<LineBreak/>
+Shortness of breath, especially on exertion<LineBreak/>
+ Fatigue<LineBreak/>
+ Chest discomfort<LineBreak/>
+Clubbing of fingers (in some cases)<LineBreak/>
+
+The disease tends to worsen over time, with a median survival of around 3-5 years after diagnosis in many cases,
+                    though some individuals may live longer. <LineBreak/>
+                    
+        <TextBlock Text="Diagnosis" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+        
+
+Diagnosis often involves a combination of physical examination, imaging (like CT scans),
+                    and lung biopsy to confirm the presence of fibrosis and exclude other 
+                    possible causes of lung disease. <LineBreak/>
+Specific diagnostic tests may include spirometry (lung function tests), which may show a restrictive pattern of
+                    breathing, and possibly bronchoscopy with bronchoalveolar lavage (BAL) to collect fluid for analysis. <LineBreak/>
+
+                    
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Treatment options are limited and typically focus on symptom management, 
+There’s no cure, but treatments may slow the progression:<LineBreak/>
+
+Anti-fibrotic drugs like pirfenidone and nintedanib<LineBreak/>
+ Oxygen therapy<LineBreak/>
+ Pulmonary rehabilitation<LineBreak/>
+ Also
+Medications like corticosteroids and immunosuppressants may be used to reduce inflammation, but their effectiveness can vary.  
+Pulmonary rehabilitation programs can help improve breathing and exercise capacity. 
+In severe cases, lung transplantation may be an option.<LineBreak/>
+        <TextBlock Text="Traditional/Home Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+ Avoid exposure to smoke, dust, pollutants<LineBreak/>
+ Stay hydrated<LineBreak/>
+ Eat antioxidant-rich foods (e.g., turmeric, ginger, garlic)<LineBreak/>
+ Gentle breathing exercises<LineBreak/>
+ Keep up with vaccinations (like flu and pneumococcal)<LineBreak/>
+
+          
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+</Page>

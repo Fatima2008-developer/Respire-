@@ -1,0 +1,108 @@
+﻿<Page x:Class="Respire_.Flu"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Flu">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+
+                <TextBlock Text="Flu" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-145,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+
+
+Flu, also known as influenza, is a contagious respiratory illness caused by influenza viruses. It affects the nose, throat,
+                    and lungs and can range from mild to severe, even leading to death in some cases. Unlike the common cold,
+                    the flu often comes on suddenly with symptoms like fever, muscle aches, sore throat, and a cough. <LineBreak/>
+
+The flu is easily spread through respiratory droplets produced when an infected person
+                    coughs or sneezes, or by touching contaminated surfaces and then touching your face.<LineBreak/> 
+
+While most people recover within a few days, the flu can cause serious complications, especially in young children, older adults,
+                    and those with underlying health conditions.<LineBreak/>
+        <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+        
+
+The Flu is Caused by viruses,
+Influenza viruses are the culprits behind the flu, and there are different types, including A, B, and C. <LineBreak/>
+
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+        
+
+The influenza virus enters the body through the airways, infecting the cells lining the respiratory tract. The immune
+                    system responds, causing inflammation and symptoms like fever and body aches. The virus can mutate frequently,
+                    which is why new strains appear each year.
+
+        <TextBlock Text="symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+                    
+High fever and chills<LineBreak/>
+Cough and sore throat<LineBreak/>
+Muscle aches and fatigue
+ Headache<LineBreak/>
+Runny or stuffy nose<LineBreak/>
+ In some cases, leads to complications like pneumonia, especially in the elderly or immunocompromised.<LineBreak/>
+
+
+The flu and the common cold share some symptoms, but the flu tends to be more severe and include 
+                    symptoms like fever, body aches, and fatigue, that are less common or less pronounced with a cold. <LineBreak/>
+                    
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+        
+
+Antiviral medications (e.g., oseltamivir/Tamiflu, zanamivir) — best taken within 48 hours of symptom onset <LineBreak/>
+ Fever reducers: paracetamol or ibuprofen<LineBreak/>
+ Rest and hydration<LineBreak/>
+ Oxygen support in severe cases<LineBreak/>
+ Annual flu vaccine is the best prevention<LineBreak/>
+
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    
+                    1. Ginger Tea – reduces sore throat and inflammation         <LineBreak/>
+                    2. Honey and Lemon– soothes cough and boosts immunity       <LineBreak/>
+                    3. Garlic – natural antiviral and immune booster              <LineBreak/>
+                    4. Elderberry syrup – may reduce flu duration<LineBreak/>
+                    5. Steam Inhalation with Eucalyptus or Mint – clears nasal congestion<LineBreak/>
+                    6. Turmeric Milk (Golden Milk) – reduces inflammation<LineBreak/>
+                    7. Black seed oil with warm water<LineBreak/>
+
+        <TextBlock Text="Home prevention tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Wash hands regularly with soap<LineBreak/>
+ Use a face mask during outbreaks<LineBreak/>
+Avoid close contact with infected people<LineBreak/>
+ Keep surfaces disinfected<LineBreak/>
+Get enough rest to boost immunity<LineBreak/>
+ Eat a nutritious diet rich in fruits and vegetables<LineBreak/>
+ Avoid smoking or smoky environments<LineBreak/>
+
+
+
+
+Annual flu vaccination is the best way to protect yourself from the flu. Good hygiene practices, 
+                    like frequent handwashing and covering coughs and sneezes, can also help prevent the
+                    spread of the virus.<LineBreak/>
+                    
+ Summary:<LineBreak/>
+
+ is a contagious respiratory illness caused by the influenza virus, often seasonal. While it usually resolves in a few days,
+                    it can be dangerous for some. Vaccination, good hygiene, early treatment, and natural support methods help
+                    reduce risk and improve recovery.
+
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+</Page>

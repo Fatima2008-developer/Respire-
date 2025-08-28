@@ -1,0 +1,142 @@
+﻿<Page x:Class="Respire_.Allergies"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Allergies">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+                <TextBlock Text="Allergies" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,-140,50,50"
+                        Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+
+                    Allergies are an overreaction of the immune system to harmless substances known as allergens, 
+                    such as dust, pollen, certain foods, insect stings, pet dander, or medications.
+The body mistakenly treats these substances as dangerous, triggering a chain reaction that leads to
+                    symptoms in the skin, respiratory system, digestive system, or even entire body.
+                    
+                    
+                     When someone with allergies encounters an allergen, their body mistakenly
+                    identifies it as a threat and triggers an immune response, leading to various symptoms.
+                    These reactions can range from mild, like sneezing and itching, to severe and life-threatening, 
+                    like anaphylaxis. 
+Key points about allergies:<LineBreak/>
+Allergens:<LineBreak/>
+These are substances that trigger allergic reactions. Common allergens include pollen, 
+                    dust mites, pet dander, certain foods, insect stings, and medications. <LineBreak/>
+Immune System Response:<LineBreak/>
+The immune system produces antibodies, particularly IgE, to fight off the perceived threat. 
+                    These antibodies trigger the release of chemicals like histamine, which cause the allergy symptoms. <LineBreak/>
+
+Respiratory-related allergies include:<LineBreak/>
+                    Allergic Rhinitis (Hay Fever)<LineBreak/>
+                    Allergic Asthma<LineBreak/>
+                    Dust Mite Allergy<LineBreak/>
+                    Mold Allergy<LineBreak/>
+                    Pet Allergy<LineBreak/>
+
+                <TextBlock Text="Pathophysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+               
+
+1. First Exposure:<Run/>
+   The body is exposed to an allergen and produces IgE antibodies against it.<LineBreak/>
+                   2 . Re-exposure:<Run/>
+   The IgE antibodies trigger mast cells to release histamine and other chemicals.<LineBreak/>
+                   3 . Histamine Effects:<Run/>
+                    Swelling of mucous membranes<LineBreak/>
+                    Increased mucus production<LineBreak/>
+                    Smooth muscle contraction (in asthma)<LineBreak/>
+                    Skin itching or rash<LineBreak/>
+
+This cascade leads to sneezing, coughing, shortness of breath, and inflammation.<LineBreak/>
+                    
+                    
+                    
+                <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    
+                    
+Allergies can be influenced by a combination of genetic predisposition and environmental factors,
+                    Many Factors cam be through food,fruits,dust,or drugs.<LineBreak/>
+
+
+                <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Allergic reactions can manifest in different ways, 
+                    depending on the allergen and the individual. Common symptoms include <LineBreak/>
+
+                   (Depending on Allergy Type):
+
+ Sneezing, nasal congestion <LineBreak/>
+                    Watery or itchy eyes <LineBreak/>
+                    Coughing, wheezing, or chest tightness<LineBreak/>
+                    Skin rashes or hives<LineBreak/>
+                    Swelling of lips, face, or throat<LineBreak/>
+                    Stomach upset (in food allergies)<LineBreak/>
+                    Severe Reaction: Anaphylaxis (life-threatening):<LineBreak/>
+                    Difficulty breathing<LineBreak/>
+                    Rapid heartbeat<LineBreak/>
+                    Swelling of throat or tongue<LineBreak/>
+                    Drop in blood pressure<LineBreak/>
+                    Loss of consciousness<LineBreak/>
+ 
+                   
+                <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    
+While there's no cure for allergies, various treatments can help manage symptoms, Avoiding known allergens is also crucial. <LineBreak/>
+Treatment depends on severity and allergen type:<LineBreak/>
+                    Antihistamines(e.g., loratadine, cetirizine)<LineBreak/>
+                    Decongestants(for nasal symptoms)<LineBreak/>
+                    Inhalers (for allergic asthma)<LineBreak/>
+                    Nasal corticosteroids<LineBreak/>
+                    auto-injector (EpiPen) — for anaphylaxis<LineBreak/>
+                    shots (immunotherapy) for long-term desensitization.<LineBreak/>
+                    
+                    
+                <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+
+Herbs can support the immune system and reduce allergic inflammation:<LineBreak/>
+                    Local honey: May help build tolerance to pollen<LineBreak/>
+                    Ginger and turmeric tea: Anti-inflammatory and calming<LineBreak/>
+                    Butterbur: May work like antihistamines<LineBreak/>
+                    Green tea: Natural antioxidant and mild antihistamine<LineBreak/>
+                    Quercetin-rich foods(apples, onions, kale): Natural mast cell stabilizer<LineBreak/>
+                    Always use herbs with caution, especially in food-sensitive individuals.<LineBreak/>
+
+                    
+                        
+                    
+                <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    
+
+ Identify and avoid known allergens<LineBreak/>
+                    Use dust mite-proof covers on pillows and mattresses<LineBreak/>
+                    Bathe pets regularly and keep them off furniture<LineBreak/>
+                    Use HEPA filters in vacuums and air conditioners<LineBreak/>
+                    Wash hands and face after outdoor exposure<LineBreak/>
+                    Keep windows closed during high-pollen seasons<LineBreak/>
+                    Avoid strong perfumes and cleaning sprays<LineBreak/>
+
+ Summary:<LineBreak/>
+                    Allergies are immune system reactions to harmless substances like dust,
+                    pollen, or food. They can affect the nose, lungs, skin, or gut, and may be mild or
+                    life-threatening. Treatment includes antihistamines, inhalers, and avoiding triggers, whie
+                    traditional remedies may support prevention.
+
+                    
+                    
+                    
+                </TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

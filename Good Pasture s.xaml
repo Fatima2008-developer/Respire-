@@ -1,0 +1,114 @@
+﻿<Page x:Class="Respire_.Good_Pasture_s"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Good_Pasture_s">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+
+                <TextBlock Text="Good Pasture Syndrome (GPS)" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-145,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+Goodpasture syndrome is a rare autoimmune disease where the body's immune system mistakenly attacks healthy tissues in the lungs
+                    and kidneys. Specifically, it targets a protein called collagen type IV, found in the basement membranes of
+                    these organs, leading to inflammation and potential damage. This can manifest as lung-related symptoms like 
+                    coughing up blood and shortness of breath, as well as kidney issues like blood in the urine and kidney failure.<LineBreak/>
+                    
+                 <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+   
+What happens in Goodpasture syndrome?<LineBreak/>
+
+The immune system produces proteins (anti-glomerular basement membrane (anti-GBM) antibodies that normally fight off infections) that mistakenly target the body's own tissues,
+                    specifically collagen type IV in the lungs and kidneys. <LineBreak/>
+These antibodies bind to the collagen in the basement membranes of the lungs and kidneys, causing inflammation and damage. <LineBreak/>
+
+This attack can lead to:<LineBreak/>
+Lung Damage: Bleeding into the air sacs (alveoli) of the lungs, causing symptoms like coughing up 
+                    blood, shortness of breath, and chest pain. <LineBreak/>
+Kidney Damage: Inflammation of the kidney filters (glomeruli), leading to glomerulonephritis, 
+                    which can progress to kidney failure. <LineBreak/>
+
+It can be life-threatening if not treated promptly.<LineBreak/>
+
+        <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+The exact cause of Goodpasture syndrome is unknown, but it's considered an autoimmune disease, meaning the body's immune system 
+                    mistakenly attacks its own tissues. <LineBreak/>
+There may be a genetic predisposition, and environmental factors like certain infections or exposure to toxins might play a 
+                    role in triggering the disease. <LineBreak/>
+Some individuals may also develop Goodpasture syndrome after certain medical procedures or due to specific medications. <LineBreak/>
+                    
+                    
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+        
+ In the lungs:<LineBreak/>
+
+ Coughing up blood (hemoptysis)<LineBreak/>
+ Shortness of breath<LineBreak/>
+ Fatigue<LineBreak/>
+ Chest pain<LineBreak/>
+
+In the kidneys:<LineBreak/>
+
+ Blood in the urine (hematuria)<LineBreak/>
+ Swelling in legs or face<LineBreak/>
+ High blood pressure<LineBreak/>
+ Kidney failure symptoms (nausea, confusion)<LineBreak/>
+
+        <TextBlock Text="Medical Treatment And Diagnosis" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+Early diagnosis and treatment are crucial for preventing severe organ damage often involves:<LineBreak/>
+
+Diagnosis:<LineBreak/>
+
+ Blood tests (anti-GBM antibodies)<LineBreak/>
+ Urine tests<LineBreak/>
+ Chest X-ray or CT scan<LineBreak/>
+ Kidney or lung biopsy<LineBreak/>
+
+ Treatment:<LineBreak/>
+
+Plasmapheresis – filters antibodies from the blood<LineBreak/>
+Immunosuppressants (e.g. corticosteroids, cyclophosphamide)<LineBreak/>
+Oxygen therapy<LineBreak/>
+ Dialysis if kidney failure occurs<LineBreak/>
+ Kidney transplant (in severe cases)<LineBreak/>
+Medications to Manage symptoms.<LineBreak/>
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+ These remedies do not cure the disease but may help in recovery and immune balance.<LineBreak/>
+
+Turmeric (curcumin) – anti-inflammatory and renal support<LineBreak/>
+Astragalus root – supports immune function and kidney health<LineBreak/>
+Dandelion tea – mild diuretic for kidney detox<LineBreak/>
+Nettle leaf – reduces inflammation and supports kidneys<LineBreak/>
+Ginger – supports overall immunity<LineBreak/>
+
+Always consult a healthcare provider before using herbs alongside immunosuppressants.<LineBreak/>
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+While Goodpasture Syndrome cannot be fully prevented due to its autoimmune nature, you can reduce risks and complications:<LineBreak/>
+
+Avoid smoking – a major trigger for lung bleeding<LineBreak/>
+Avoid exposure to hydrocarbons (solvents, gasoline fumes)<LineBreak/>
+ Use masks in dusty/chemical areas<LineBreak/>
+ Limit salt and protein intake if kidneys are affected<LineBreak/>
+ Stay hydrated and monitor blood pressure<LineBreak/>
+ Regular checkups if you have autoimmune tendencies<LineBreak/>
+Summary:<LineBreak/>
+
+Goodpasture Syndrome is a serious autoimmune condition where antibodies attack the lungs and kidneys. Immediate medical care is vital. Herbal and home remedies can help support healing, but prevention focuses on reducing environmental triggers and managing overall health.
+                </TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

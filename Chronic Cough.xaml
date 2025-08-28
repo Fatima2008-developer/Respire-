@@ -1,0 +1,129 @@
+﻿<Page x:Class="Respire_.Chronic_Cough"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Chronic_Cough">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Chronic Cough" Style="{DynamicResource textblock}" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+
+                    
+A chronic cough is a cough that persists for eight weeks or longer in adults, or four weeks or longer in children.
+                    It's a symptom, not a disease itself, and often indicates an underlying health condition. Chronic 
+                    coughs can significantly impact quality of life, potentially disrupting sleep and causing fatigue, 
+                    and in severe cases, even lead to vomiting, dizziness, or rib fractures.<LineBreak/>
+
+                <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+Upper Respiratory Conditions:
+Allergies, postnasal drip (mucus dripping down the back of the throat), sinus infections, and asthma are frequent culprits. <LineBreak/>
+Gastrointestinal Issues:
+Gastroesophageal reflux disease (GERD), where stomach acid flows back into the esophagus, can trigger a chronic cough. <LineBreak/>
+Respiratory Infections:
+Persistent coughs can result from long-lasting colds, pneumonia, or bronchitis. <LineBreak/>
+Smoking and Exposure:
+Smoking tobacco, or being exposed to secondhand smoke, can also lead to chronic cough. <LineBreak/>
+Other Conditions:
+Bronchiectasis, chronic obstructive pulmonary disease (COPD), and even certain lung infections can be the cause.<LineBreak/> 
+What to do:
+If a cough lasts for more than a few weeks, it's important to consult with a healthcare professional to determine 
+                    the underlying cause and receive appropriate treatment. The specific treatment for a chronic cough will 
+                    depend on its cause. For example, if allergies are the trigger, antihistamines or nasal corticosteroids might be
+                    prescribed. If it's due to GERD, medications to reduce stomach acid production might be necessary. <LineBreak/>
+
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+                    
+The cough reflex is triggered by irritation or inflammation in the airways, throat, or lungs.<LineBreak/>
+In chronic cough, the trigger is persistent, often due to:<LineBreak/>
+
+Postnasal drip<LineBreak/>
+Asthma<LineBreak/>
+GERD (acid reflux)<LineBreak/>
+Chronic bronchitis<LineBreak/>
+Medication side effects (like ACE inhibitors)<LineBreak/>
+Infections or environmental irritants<LineBreak/>
+
+Sometimes, no obvious cause is found — called chronic idiopathic cough.<LineBreak/>
+
+                      <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+                    
+Persistent dry or productive cough (day and/or night)<LineBreak/>
+Throat irritation or soreness<LineBreak/>
+Hoarseness or voice strain<LineBreak/>
+Chest pain from frequent coughing<LineBreak/>
+Fatigue or poor sleep<LineBreak/>
+ In some cases: vomiting,urinary leakage, or even rib fractures due to intense coughing<LineBreak/>
+
+Chronic cough can significantly reduce quality of life if untreated.<LineBreak/>
+
+
+  <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+                    
+Treatment depends on the underlying cause:
+
+For postnasal drip:
+
+  Antihistamines or nasal sprays<LineBreak/>
+For asthma-related cough:
+
+ Inhaled bronchodilators and corticosteroids<LineBreak/>
+For acid reflux (GERD):
+
+   Proton pump inhibitors (e.g., omeprazole),
+  Diet and lifestyle changes<LineBreak/>
+For chronic bronchitis:
+
+  Inhalers and mucolytics<LineBreak/>
+For medication-induced cough:
+
+  Switching to another medication<LineBreak/>
+Cough suppressants may be used temporarily (e.g., codeine-based syrups)<LineBreak/>
+
+Investigations like chest X-ray, spirometry, or CT may be done if persistent<LineBreak/>
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+These help soothe and reduce coughing:<LineBreak/>
+Black seed Oil with Warm water<LineBreak/>
+Honey + warm water/lemon – soothes the throat<LineBreak/>
+Licorice root tea – calms irritated airways<LineBreak/>
+Ginger tea – anti-inflammatory<LineBreak/>
+Garlic in warm soup – boosts immunity<LineBreak/>
+Steam inhalation – especially for cough due to mucus buildup<LineBreak/>
+Bitter kola (locally used in West Africa) – helps with cough in some traditional practices<LineBreak/>
+        <TextBlock Text="Home AndPrevention Tips" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+Avoid smoking and secondhand smoke<LineBreak/>
+ Keep indoor air clean and humidified<LineBreak/>
+ Avoid allergens or strong smells (perfumes, cleaning agents)<LineBreak/>
+ Avoid acidic foods if GERD is a trigger<LineBreak/>
+ Raise the head of your bed if coughing at night<LineBreak/>
+ Stay hydrated to thin mucus<LineBreak/>
+ Treat underlying conditions promptly (asthma, sinusitis, reflux, etc.)<LineBreak/>
+
+ Summary<LineBreak/>
+
+ A chronic cough lasts more than 8 weeks and is usually a sign of an underlying condition like asthma, reflux, allergies, or chronic bronchitis.
+Treatment depends on the cause and may include inhalers, acid reducers, antihistamines, or lifestyle changes.
+Natural remedies like honey and steam may help soothe symptoms, but full evaluation is important for proper management.
+
+
+                    
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+</Page>

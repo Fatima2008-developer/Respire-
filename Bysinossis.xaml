@@ -1,0 +1,101 @@
+﻿<Page x:Class="Respire_.Bysinossis"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Bysinossis">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Byssinosis (Brown Lung Diseases)" Style="{DynamicResource textblock}" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+                    
+Byssinosis is a lung disease caused by inhaling dust from unprocessed cotton, flax, or hemp fibers.
+                    It's also known as "brown lung disease" or "cotton worker's lung" and is primarily an occupational
+                    hazard for textile workers. The condition causes breathing difficulties, chest tightness, and can 
+                    lead to chronic lung problems with prolonged exposure. <LineBreak/>
+
+It’s most common in textile workers— especially those who work in cotton processing.
+Textile workers who are also involved in processing flax, hemp, or sisal are most susceptible to byssinosis. 
+<LineBreak/>
+
+        <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+                    
+Byssinosis is triggered by inhaling dust containing a toxin produced by bacteria found in raw cotton or 
+                    other vegetable fibers. <LineBreak/>
+
+        <TextBlock Text="Pathophysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+ Repeated exposure to cotton dust or plant fibers triggers inflammation in the bronchioles (small airways)<LineBreak/>
+ This causes tightening of the airways, especially at the beginning of the work week — leading to the term "Monday Fever"<LineBreak/>
+ Over time, the inflammation can become chronic, leading to scarring and permanent breathing problems<LineBreak/>
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Chest tightness (especially on the first day back to work)<LineBreak/>
+Shortness of breath, which may improve on weekends or days off<LineBreak/>
+Wheezing and coughing<LineBreak/>
+Fatigue<LineBreak/>
+In severe cases: chronic bronchitis-like symptoms, reduced lung function, or permanent disability<LineBreak/>
+
+With continued exposure, symptoms can become more persistent, and in severe cases, lead to irreversible 
+                    lung damage and chronic obstructive pulmonary disease (COPD). <LineBreak/>
+
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+
+There’s no cure, but symptoms can be managed and progression can be slowed:<LineBreak/>
+
+Bronchodilators – to open airways<LineBreak/>
+Inhaled corticosteroids– reduce inflammation<LineBreak/>
+Vaccination – flu and  pneumococcal vaccines to avoid infections<LineBreak/>
+Remove or reduce dust exposure (change work environment if possible)<LineBreak/>
+Pulmonary rehab for severe cases<LineBreak/>
+Spirometry or lung function tests to monitor disease<LineBreak/>
+
+Early diagnosis and avoiding further exposure is the most effective step.<LineBreak/>
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+                  
+ These remedies are symptom-soothing, not curative:<LineBreak/>
+
+Steam inhalation with eucalyptus or peppermint<LineBreak/>
+Honey and ginger tea – soothes cough and clears mucus<LineBreak/>
+Garlic – helps with immune support and airway inflammation<LineBreak/>
+Licorice root tea – may soothe bronchial tubes<LineBreak/>
+Scent leaf (effirin) – anti-inflammatory effects<LineBreak/>
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Use protective masks in textile or dusty environments<LineBreak/>
+ Improve factory air filtration and ventilation<LineBreak/>
+ Don’t smoke — worsens lung damage<LineBreak/>
+ Shower and change clothes after work<LineBreak/>
+ Regular lung checkups<LineBreak/>
+ Use air purifiers at home<LineBreak/>
+ Stay vaccinated to prevent respiratory infections<LineBreak/>
+
+ Summary<LineBreak/>
+
+Byssinosis is a chronic lung disease caused by breathing in cotton dust or fibers in textile factories.
+ Symptoms include coughing, wheezing, and chest tightness, especially at the start of the workweek.
+ Over time, it can cause chronic breathing problems. Treatment includes bronchodilators, avoiding dust
+                    exposure, and using masks and good ventilation.
+
+
+
+
+
+
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

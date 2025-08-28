@@ -1,0 +1,113 @@
+﻿<Page x:Class="Respire_.Foreign_body_A"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Foreign_body_A">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+
+                <TextBlock Text="Foreign Body Aspiration (FBA)" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-145,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+
+
+
+
+        Foreign body aspiration (FBA) is the inhalation of a foreign object into the airway, potentially lodging in the larynx,
+                    trachea, or bronchi. It can lead to a range of complications, from complete airway obstruction and asphyxia
+                    to chronic lung issues like bronchiectasis or recurrent infections. The objects can be food items or non-food
+                    items like toys or small objects.  It is more common in children, the elderly, or people with swallowing
+                    difficulties.<LineBreak/>
+
+Key points about foreign body aspiration:<LineBreak/>
+What it is:<LineBreak/>
+The accidental inhalation of a foreign object into the respiratory tract. 
+Common objects:<LineBreak/>
+Commonly aspirated items include food (like nuts, seeds, or pieces of hot dogs), small toys, and other small objects.<LineBreak/>
+
+        <TextBlock Text="Risk Factors And Complications" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+Risk factors:<LineBreak/>
+Young children are particularly susceptible due to their tendency to explore with their mouths, limited chewing ability, 
+                    and the shape of their airways. Other risk factors include altered mental status (from alcohol or drugs), 
+                    neurological disorders, and dental <LineBreak/>
+    
+Potential complications:<LineBreak/>
+Complications can include airway obstruction, pneumonia, bronchiectasis, and even death if the airway is completely blocked. <LineBreak/>
+
+
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+    
+When a foreign object enters the air passages, it can partially or completely block airflow. This may cause irritation,
+                    inflammation, or even lung collapse if left untreated. The body may attempt to expel it through coughing, 
+                    but in severe cases, it needs medical removal.<LineBreak/>
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+        
+Sudden coughing or choking<LineBreak/>
+Wheezing or noisy breathing (stridor)<LineBreak/>
+Difficulty breathing or shortness of breath<LineBreak/>
+Bluish skin (cyanosis) in severe cases<LineBreak/>
+Hoarseness or voice changes<LineBreak/>
+ Infections like aspiration pneumonia may occur if object remains unnoticed<LineBreak/>
+
+
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    
+Emergency removal via:<LineBreak/>
+
+  Bronchoscopy (common and safe)<LineBreak/>
+  Laryngoscopy<LineBreak/>
+  Surgery (rare and only for deeply lodged objects)<LineBreak/>
+Supplemental oxygen if breathing is impaired<LineBreak/>
+Antibiotics if secondary infection occurs<LineBreak/>
+Corticosteroids for inflammation (if needed)<LineBreak/>
+
+  
+Diagnosis often involves a high level of suspicion, physical examination, and imaging (like chest X-rays or CT scans). Bronchoscopy
+                    (both flexible and rigid) is often used for both diagnosis and removal of the foreign body. <LineBreak/>                  
+                
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+                    
+(used for mild irritation after removal or as a comfort aid):<LineBreak/>
+
+ Never rely on traditional remedies to remove a foreign object — always seek emergency care first.<LineBreak/>
+
+Ginger tea – reduces airway inflammation after removal<LineBreak/>
+Honey – soothes sore throat post-recovery<LineBreak/>
+Warm saline gargles – ease throat irritation<LineBreak/>
+Garlic,cloves,and honey tea – supports lung recovery<LineBreak/>
+Licorice root – natural demulcent (throat soother)<LineBreak/>
+                    
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+        
+Keep small objects away from toddlers (coins, beads, nuts)<LineBreak/>
+Cut food into small, chewable pieces<LineBreak/>
+Avoid talking, laughing, or playing while eating<LineBreak/>
+ Keep young children seated and supervised during meals<LineBreak/>
+ Seek help if someone is choking and learn the Heimlich maneuver<LineBreak/>
+
+Summary:<LineBreak/>
+
+Foreign body aspiration is a dangerous condition where an object blocks the airway. It requires immediate medical attention. After treatment, natural remedies can help soothe irritation. Prevention focuses on safe eating habits and keeping small items out of reach for children.
+
+
+                    
+                    
+                    
+                    
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

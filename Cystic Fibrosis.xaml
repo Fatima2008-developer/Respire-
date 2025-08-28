@@ -1,0 +1,121 @@
+﻿<Page x:Class="Respire_.Cystic_Fibrosis"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Cystic_Fibrosis">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+
+                <TextBlock Text="Cystic Fibrosis" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+        Cystic fibrosis (CF) is a hereditary disease that causes thick, sticky mucus to build up in the lungs, digestive
+                    tract, and other organs. This mucus can lead to breathing and digestive problems, as well as other
+                    complications. CF is caused by a faulty gene that affects the cells that produce mucus, sweat, and digestive 
+                    juices. <LineBreak/>
+Here's a more detailed explanation:<LineBreak/>
+Genetic Basis:
+Cystic fibrosis is a genetic condition, meaning it's passed down in families. It's caused by a mutation in the gene that
+                    produces a protein called the cystic fibrosis transmembrane conductance regulator (CFTR). <LineBreak/>
+Thick Mucus:
+This faulty protein disrupts the normal function of cells that produce mucus, sweat, and digestive juices. Instead of being 
+                    thin and slippery, these fluids become thick and sticky. <LineBreak/>
+Organ Damage:
+The thick mucus can clog the airways in the lungs, making it difficult to breathe and increasing the risk of infections. 
+                    It can also block the ducts in the pancreas, preventing digestive enzymes from reaching the intestines
+                    and leading to digestive problems and malnutrition. <LineBreak/>
+
+        <TextBlock Text="Pathohysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+ The CFTR gene (Cystic Fibrosis Transmembrane Conductance Regulator) becomes faulty<LineBreak/>
+This causes problems in how salt and water move in and out of cells<LineBreak/>
+As a result, the body makes thick mucus that builds up in:<LineBreak/>
+
+   The lungs → causing breathing problems and infections<LineBreak/>
+   The pancreas → blocking enzymes needed for digestion<LineBreak/>
+   The intestines, liver, and reproductive organs<LineBreak/>
+
+CF affects many systems, but lung problems are the most serious and life-threatening.<LineBreak/>
+
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+Chronic cough with thick mucus<LineBreak/>
+Frequent lung infections (pneumonia, bronchitis)<LineBreak/>
+Shortness of breath and wheezing<LineBreak/>
+Greasy, bulky stools or difficulty absorbing nutrients<LineBreak/>
+Poor growth or weight gain despite good appetite<LineBreak/>
+Nasal polyps or sinus issues<LineBreak/>
+Salty-tasting skin<LineBreak/>
+ In males: infertility is common<LineBreak/>
+
+CF is progressive, meaning symptoms worsen over time without proper treatment.<LineBreak/>
+
+
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+No Cure, but Treatment Exists:
+While there is no cure for cystic fibrosis, treatments are available to manage symptoms, improve quality of life,
+                    and increase life expectancy. These treatments may include medications to thin mucus, antibiotics
+                    to fight infections, and enzymes to aid digestion. <LineBreak/>
+
+
+
+CFTR modulators – target the defective protein (e.g., Trikafta, Kalydeco)<LineBreak/>
+Bronchodilators – open airways<LineBreak/>
+Mucus thinners – like hypertonic saline or dornase alfa<LineBreak/>
+Antibiotics – for lung infections (oral or inhaled)<LineBreak/>
+Airway clearance therapy – using vests, chest percussion, or devices<LineBreak/>
+Pancreatic enzyme supplements – help digestion<LineBreak/>
+Fat-soluble vitamins (A, D, E, K) – support growth and immunity<LineBreak/>
+In late stages: oxygen therapy or lung transplant<LineBreak/>
+
+Management is daily and lifelong, and often involves a team of specialists.<LineBreak/>
+
+        <TextBlock Text="Traditional/Herbal Remdies" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+Only supportive, and never as a replacement for medical care:<LineBreak/>
+
+Steam inhalation with eucalyptus or mint – helps loosen mucus<LineBreak/>
+Ginger tea – soothes inflammation and helps breathing<LineBreak/>
+Honey with turmeric or garlic – antimicrobial and immune-boosting<LineBreak/>
+Garlic soup – may help with infections and digestion<LineBreak/>
+Bitter leaf or scent leaf tea – for clearing mucus and inflammation<LineBreak/>
+Hydration – vital for thinning mucus<LineBreak/>
+
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+While CF can't be prevented, these help manage and reduce complications:<LineBreak/>
+
+ Keep surroundings clean and avoid infections<LineBreak/>
+ Stay fully vaccinated<LineBreak/>
+ Drink plenty of fluids<LineBreak/>
+Daily airway clearance routines<LineBreak/>
+ Eat high-calorie, high-protein meals with enzyme supplements<LineBreak/>
+ Avoid crowded or smoky environments<LineBreak/>
+                    Gentle breathing exercises<LineBreak/>
+ Stick to your treatment plan every day<LineBreak/>
+
+ Summary<LineBreak/>
+
+Cystic Fibrosis is a genetic disorder that causes thick mucus buildup in the lungs and digestive system.
+It leads to chronic lung infections, breathing problems, and nutrient absorption issues.
+There’s no cure, but with daily treatments, medications, and nutrition, many patients live long, meaningful lives.
+
+
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

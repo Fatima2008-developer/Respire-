@@ -1,0 +1,109 @@
+﻿<Page x:Class="Respire_.Blastomycossis"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Blastomycossis">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Blastomycosis (Pulmonary)" Style="{DynamicResource textblock}" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+
+        Blastomycosis is a fungal infection caused by inhaling spores of the fungus Blastomyces dermatitidis. 
+                    It primarily affects the lungs (pulmonary blastomycosis) but can spread to other parts of the body
+                    (extrapulmonary blastomycosis), most commonly the skin. The infection is typically acquired by breathing 
+                    in spores from soil or decaying organic matter, especially in endemic areas like the eastern and central 
+                    United States. <LineBreak/>
+Key Features of Blastomycosis:<LineBreak/>
+Causative Agent:
+Blastomyces dermatitidis, a dimorphic fungus that exists as a mold in the environment and as a yeast in the body.<LineBreak/> 
+Transmission:
+Inhalation of airborne spores from contaminated soil or decaying wood.<LineBreak/>
+                    
+                    
+Blastomycosis is endemic to certain regions, particularly the eastern and central United States, including areas around the Mississippi, Ohio, and St. Lawrence Rivers, and the Great Lakes.
+It is also found in parts of Canada and less frequently in Africa, the Middle East, India, and western North America. <LineBreak/>
+Important Considerations:
+Blastomycosis can be asymptomatic or cause mild to severe illness. 
+The infection can be life-threatening, especially if it spreads to the lungs or other vital organs. 
+Early diagnosis and treatment are crucial for preventing complications. <LineBreak/>
+
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+Most commonly affects the lungs, with symptoms like:<LineBreak/>
+
+ Persistent cough<LineBreak/>
+Fever and chills<LineBreak/>
+Chest pain<LineBreak/>
+Shortness of breath<LineBreak/>
+Fatigue or night sweats<LineBreak/>
+Weight loss<LineBreak/>
+Can mimic pneumonia or tuberculosis<LineBreak/>
+
+In severe or untreated cases, it may affect:<LineBreak/>
+
+Skin – wart-like or ulcerative lesions<LineBreak/>
+Bones and joints – pain, swelling<LineBreak/>
+      
+Brain or spinal cord – causing headaches or seizures (rare)<LineBreak/>                  
+                    
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+
+Blastomycosis requires prescription antifungal medication — treatment duration depends on severity:<LineBreak/>
+
+Mild to moderate cases:<LineBreak/>
+
+  Itraconazole (oral antifungal) for 6–12 months<LineBreak/>
+Severe or disseminated cases:<LineBreak/>
+
+  Amphotericin B (IV antifungal), followed by oral antifungals<LineBreak/>
+Hospitalization may be needed in life-threatening cases<LineBreak/>
+Oxygen support may be given if lungs are severely affected<LineBreak/>
+                    Early diagnosis and full treatment are very important to prevent complications.<LineBreak/>
+
+        <TextBlock Text="Traditional /Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+These cannot cure blastomycosis but may support recovery alongside medical care.<LineBreak/>
+
+Moringa leaf tea – immune booster<LineBreak/>
+Garlic – antifungal and immune support<LineBreak/>
+Turmeric + black pepper– anti-inflammatory<LineBreak/>
+Ginger and honey tea – soothes chest and throat<LineBreak/>
+Steam inhalation – may ease lung discomfort<LineBreak/>
+Black Seed Oil<LineBreak/>
+ Always consult a doctor — blastomycosis must not be treated with herbs alone!<LineBreak/>
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+ Wear masks when working around soil, wood, or decomposing leaves in endemic areas<LineBreak/>
+ Avoid disturbing wet, rotting wood or soil unnecessarily<LineBreak/>
+ Don’t inhale dust in forests, construction sites, or excavation zone<LineBreak/>
+ Wash hands and clothes after soil or gardening work<LineBreak/>
+ Be cautious in areas like riverbanks, lakesides, or wooded paths (where the fungus is often found)<LineBreak/>
+
+Blastomycosis is most common in parts of North America (like the U.S. Midwest and parts of Canada).<LineBreak/>
+
+ Summary<LineBreak/>
+Blastomycosis is a serious fungal infection caused by inhaling spores from Blastomyces fungus in soil and decaying wood.
+It affects the lungs primarily, causing symptoms like cough, fever, and chest pain, but can spread to the skin, bones, and brain.
+Treatment requires long-term antifungal medication.
+Wearing protective gear and avoiding exposure to contaminated soil can help prevent it.
+
+
+
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

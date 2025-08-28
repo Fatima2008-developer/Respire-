@@ -1,0 +1,121 @@
+﻿<Page x:Class="Respire_.EVALI"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="EVALI">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+
+                <TextBlock Text="E-Cigarette Vaping Use Associated Lung Injury (EVALI)" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-170,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+
+EVALI, or E-cigarette, or Vaping, Product Use Associated Lung Injury, is a serious lung condition caused by vaping.
+                    It's characterized by inflammation and damage to the lungs resulting from the use of e-cigarettes 
+                    and vaping products. The condition gained attention in late 2019 and early 2020 due to a surge in 
+                    hospitalizations and deaths linked to vaping. While the number of cases has decreased since then, 
+                    EVALI remains a concern for those who vape. <LineBreak/>
+Key aspects of EVALI:<LineBreak/>
+
+EVALI is strongly associated with vaping, specifically the inhalation of aerosolized chemicals from e-cigarettes and vaping products. 
+Vitamin E Acetate:
+Vitamin E acetate, found in some e-liquids, has been identified as a primary culprit in EVALI, though it's not the
+                    only substance implicated. <LineBreak/>
+
+                    
+        <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+ Use of e-cigarettes, especially those with:<LineBreak/>
+
+   THC<LineBreak/>
+   Nicotine<LineBreak/>
+   Vitamin E acetate (used as a thickening agent)<LineBreak/>
+Unregulated or black-market vaping products<LineBreak/>
+ Young adults and teens are especially at risk<LineBreak/>
+
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+When harmful chemicals, particularly vitamin E acetate or other oils, are inhaled into the lungs through vaping:<LineBreak/>
+
+They cause inflammation, alveolar damage, and accumulation of lipid-laden macrophages.<LineBreak/>
+ This leads to impaired gas exchange, hypoxia, and in severe cases, acute respiratory distress syndrome (ARDS).<LineBreak/>
+
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Respiratory:<LineBreak/>
+
+   Cough<LineBreak/>
+   Shortness of breath<LineBreak/>
+   Chest pain<LineBreak/>
+Gastrointestinal:<LineBreak/>
+
+   Nausea<LineBreak/>
+   Vomiting<LineBreak/>
+   Diarrhea<LineBreak/>
+Systemic:<LineBreak/>
+
+  Fever<LineBreak/>
+   Fatigue<LineBreak/>
+   Weight loss<LineBreak/>
+
+Symptoms typically develop over days to weeks.<LineBreak/>
+EVALI can be severe, with many cases requiring hospitalization, and some proving fatal.<LineBreak/> 
+        <TextBlock Text="Diagnosis" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+History of recent vaping (within 90 days)<LineBreak/>
+Chest X-ray or CT scan showing bilateral infiltrates<LineBreak/>
+Exclusion of other infections (rule out pneumonia, COVID-19, etc.)<LineBreak/>
+Bronchoscopy may show lipid-laden macrophages<LineBreak/>
+
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+Hospitalization in moderate/severe cases<LineBreak/>
+Oxygen therapy or mechanical ventilation in severe cases<LineBreak/>
+Corticosteroids (like prednisone) to reduce lung inflammation<LineBreak/>
+Antibiotics (initially) until infection is ruled out<LineBreak/>
+IV fluids and supportive care<LineBreak/>
+Discontinuation of all vaping products<LineBreak/>
+
+
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                  (  Not recommended as primary treatment but may help lung healing after recovery.)<LineBreak/>
+
+Ginger tea – for anti-inflammatory effects<LineBreak/>
+Licorice root – supports respiratory system<LineBreak/>
+Turmeric – antioxidant properties<LineBreak/>
+Steam inhalation with eucalyptus or Black seed<LineBreak/>
+  Always use under medical supervision after the acute phase.<LineBreak/>
+
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+The best way to prevent EVALI is to avoid using e-cigarettes and vaping products altogether. <LineBreak/>
+
+Stop all vaping and e-cigarette use<LineBreak/>
+ Avoid products with THC or vitamin E acetate<LineBreak/>
+Do not use black-market or unregulated cartridges<LineBreak/>
+ Educate others on the risks of vaping<LineBreak/>
+ Stay hydrated and rest if recovering<LineBreak/>
+
+Summary<LineBreak/>
+
+EVALI is a dangerous lung injury caused by vaping harmful substances, especially THC and vitamin E acetate. It presents with respiratory, GI, and systemic symptoms. Early recognition and medical treatment with steroids and oxygen are key. Prevention focuses on completely avoiding vaping.
+
+                </TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+</Page>

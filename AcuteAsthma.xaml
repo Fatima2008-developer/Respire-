@@ -1,0 +1,245 @@
+﻿<Page x:Class="Respire_.AcuteAsthma"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AcuteAsthma">
+
+    <Grid Background="{DynamicResource BackGround}">
+        
+        
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Margin="-2,6,2,-6"  Style="{DynamicResource Mys}">
+            <StackPanel>
+
+                <Button Width="150" Height="55"  Margin="5" Click="Button_Click"
+       Style="{DynamicResource mybutton}" FontSize="25" 
+        Content="Back" HorizontalAlignment="left" VerticalAlignment="top"/>
+
+            <TextBlock Text="Acute Asthma" Margin="8" FontSize="39"
+                       FontWeight="Heavy" Style="{DynamicResource textblock}"/>
+
+                <TextBlock Margin="0,-5,0,0" FontSize="27" TextWrapping="Wrap" FontStyle="Normal" FontWeight="ExtraBold" LineHeight="55" TextAlignment="Justify"
+                       Style="{DynamicResource textblock}" Padding="8" >
+                Acute asthma, also known as an asthma attack or acute severe asthma, is a sudden and severe
+                    worsening of asthma symptoms that requires  medical attention. It's characterized by inflammation and narrowing of the airways, making it difficult to breathe,
+                     and can be life-threatening if not treated promptly.(also called acute exacerbation of asthma) is a sudden worsening of
+                asthma symptoms due to airway inflammation, narrowing, and mucus production. It leads to shortness of breath, wheezing,
+                chest tightness, and may require urgent medical treatment.
+                <LineBreak/>
+
+                <TextBlock  Margin="6" FontSize="39" Text="(Pathophysiology)"
+               FontWeight="Heavy" Style="{DynamicResource textblock}"/>
+
+                <LineBreak/>
+
+                In asthma, the airways are chronically inflammed and overly sensitive.
+
+During an acute attack:
+                <LineBreak/>
+                a). The bronchi become inflamed.
+
+                <LineBreak/>
+                b). The muscles around the airways tighten (bronchospasm).
+                <LineBreak/>
+                c). The lining of the airways produces thick mucus.
+                <LineBreak/>
+                d). This leads to narrowed airways, trapping air and making it hard to breathe.
+
+                <LineBreak/>
+                <Run/>
+                If untreated, this can lead to severe hypoxia, respiratory failure, or even death.
+                               
+               Acute asthma symptoms appear suddenly and can progress rapidly. 
+                Worsening symptoms
+                     Patients  may experience increased coughing, wheezing, shortness of breath, and chest tightness. 
+                           Resistance to usual treatment:
+                         The typical asthma medications, like inhalers, may not provide relief during an acute attack. 
+                           Potential for severe complications:
+If not treated, acute asthma can lead to respiratory failure, requiring hospitalization and even mechanical ventilation.
+                <LineBreak/>
+
+
+                Causes And Triggers
+                <LineBreak/>
+
+                Allergens: Exposure to allergens like pollen, dust mites, or pet dander can trigger an attack.
+                <LineBreak/>
+
+                Irritants: Smoke, air pollution, and other irritants can also cause acute asthma.
+                <LineBreak/>
+
+                Exercise: Physical activity can trigger attacks in some individuals.
+                <LineBreak/>
+                Infections: Viral or bacterial respiratory infections are common triggers.
+                <LineBreak/>
+
+                Poorly controlled asthma: Not taking prescribed medications or failing to follow an asthma action plan
+                         can increase the risk of attacks.
+                <LineBreak/>
+
+                Strong Emotions
+                <LineBreak/>
+                <TextBlock  Text=" How It Affects the Body (Symptoms And Complications)"
+         Padding="22"
+        Height="70" Style="{DynamicResource textblock}" />
+
+
+                <LineBreak/>
+                <TextBlock Text=" Symptoms Of An Acute Attack:" Padding="10" 
+        Height="70" Style="{DynamicResource textblock}" />
+                <LineBreak/>
+                Sudden Shortness of Breath
+                <LineBreak/>
+                Wheezing or whistling breath
+                <LineBreak/>
+                Chest tightness
+                <LineBreak/>
+                Coughing (especially at night or early morning)
+                <LineBreak/>
+                Difficulty speaking in full sentences
+                <LineBreak/>
+                Feeling anxious or panicked
+                <LineBreak/>
+                Rapid heartbeat
+                <LineBreak/>
+                Bluish lips/fingernails (late sign)
+                <LineBreak/>
+
+                Confusion, agitation, or difficulty concentrating.
+Sweating.
+                <LineBreak/>
+                Chest retractions (using neck and chest muscles to breathe).
+
+                <LineBreak/>
+                ( Note) wheezing sounds are of varieties:
+                <LineBreak/>
+                Fainted Whezzings(More Common in Severe Cases)
+
+                    <LineBreak/>
+                    Expiratory whezzings(Common in Asthma attacks)
+                    <LineBreak/>
+                    Both expiratory and inhalatory whezzings(Moderate to severe Asthma)
+                    <LineBreak/>
+                <TextBlock Text=" Complications" Padding="10" 
+Height="70" Style="{DynamicResource textblock}" />
+
+
+                <LineBreak/>
+
+                Exercise: Physical activity can trigger attacks in some individuals.
+                <LineBreak/>
+
+                Infections: Viral or bacterial respiratory infections are common triggers.
+                <LineBreak/>
+
+                Poorly controlled asthma: Not taking prescribed medications or failing to follow an asthma action plan
+                         can increase the risk of attacks.
+
+                <LineBreak/>
+                Strong Emotions
+                <LineBreak/>
+
+
+                Status asthmaticus (life-threatening prolonged attack)
+                    
+                <LineBreak/>
+                Respiratory failure
+              <LineBreak/>
+                Hypoxia-related organ damage
+                <LineBreak/>
+                Death if not treated quickly
+                <LineBreak/>
+
+                 <TextBlock Text=" Medical Treatment" Padding="10" FontSize="33"
+Height="70" Style="{DynamicResource textblock}" />
+<LineBreak/>
+Urgent care is needed for acute asthma:
+                    <LineBreak/>
+
+ 
+                    
+                                 <TextBlock Text="At Home" Padding="10" FontSize="33"
+Height="70" Style="{DynamicResource textblock}" />    
+                    
+<LineBreak/>
+Use reliever inhaler (usually Salbutamol or Albuterol) — 2 puffs every 20 minutes (up to 3 times)
+                    <LineBreak/>
+                    Sitting in an  upright Position, stay calm
+                    <LineBreak/>
+Seek emergency help if no relief
+                    <LineBreak/>
+
+                    
+        <TextBlock Text="In The Hospital" Padding="10" FontSize="33"
+Height="70" Style="{DynamicResource textblock}" />    
+                    
+ 
+<LineBreak/>
+Nebulized bronchodilators (salbutamol, ipratropium)
+                    <LineBreak/>
+Corticosteroids (oral or IV, e.g., prednisolone)
+                    <LineBreak/>
+Oxygen therapy
+               IV fluids(e.g Hydrocortism)
+                        <LineBreak/>
+                      Magnesium sulfate (for severe attacks)
+                    <LineBreak/>
+                    
+             Intubation And ventilation (in life-threatening cases)
+                         <LineBreak/>
+        <TextBlock Text="Traditional/Herbal Remedies" Padding="10" FontSize="33"
+Height="70" Style="{DynamicResource textblock}" />    
+      
+                    
+                    
+
+                     
+<LineBreak/>
+Acute asthma must always be treated medically. However, 
+                    some herbs are used long-term to reduce asthma frequency (not during an attack):
+<LineBreak/>
+Ginger: Natural bronchodilator
+                    <LineBreak/>
+Turmeric: Anti-inflammatory effects
+                    <LineBreak/>
+Honey + warm water: Soothes throat and mild cough
+                    <LineBreak/>
+Black seed (Nigella sativa): Shown in some studies to improve asthma control
+                    <LineBreak/>
+Garlic: Helps reduce inflammation and mucus
+                    <LineBreak/>
+Eucalyptus oil inhalation: Clears nasal passages
+                    <LineBreak/>
+                    Use of Black seed oil
+                    <LineBreak/>
+                    Combination of honey,ginger,cloves and hot water to reduce Anti inflammatory Effects
+                    <LineBreak/>
+                    Inhalation of Onion(helps in reducing Anti inflammatory effects,there by opening the airways
+                    <LineBreak/>
+
+ These are preventive or supportive  never a replacement for inhalers.
+
+<LineBreak/> Home Prevention Tips
+<LineBreak/>
+Use preventer inhalers dailyas prescribed
+            <LineBreak/> Avoid asthma triggers: dust, smoke, cold air, pets, strong perfumes<LineBreak/>
+                    Keep home well-ventilated and dust-free<LineBreak/>
+                    Use mattress covers to reduce dust mites<LineBreak/> Stay hydrated<LineBreak/>
+                    Use steam therapy (cautiously)<LineBreak/> Follow an asthma action plan from a doctor<LineBreak/>
+                    Ensure vaccinations are up-to-date (flu, COVID)<LineBreak/> ✅ Summary:
+
+Acute Asthma is a sudden, severe asthma attack caused by airway inflammation, muscle tightening,
+                    and mucus buildup. It can be life-threatening if not treated with inhalers, oxygen,
+                    and steroids. Herbal and home methods are helpful for prevention — not for emergency treatment.
+
+
+                    
+
+              </TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

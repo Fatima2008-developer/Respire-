@@ -1,0 +1,184 @@
+﻿<Page x:Class="Respire_.Atelactasis"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Atelactasis">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+                <TextBlock Text="Atelactasis" Style="{DynamicResource textblock}" FontSize="36" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+                    
+
+Atelectasis is the collapse of a lung or part of a lung, also known as a lobe. 
+                    It happens when tiny air sacs within the lung, called alveoli, lose air.
+                    it is the partial or complete collapse of a part of the lung (lobule, lobe, or entire lung),
+                    leading to reduced gas exchange. It occurs when the alveoli (air sacs) become deflated or filled 
+                    with fluid, preventing them from expanding normally.<LineBreak/>
+                    
+Atelectasis is one of the most common breathing complications after surgery. It's also a possible
+                    complication of other respiratory problems, including cystic fibrosis, lung tumors, chest injuries, 
+                    fluid in the lung and respiratory weakness. You may develop atelectasis if you breathe in a foreign object.
+
+This condition can make breathing hard, particularly if you already have lung disease. Treatment depends on what's 
+                    causing the collapse and how severe it is.
+
+The definition of atelectasis is broader than pneumothorax. Pneumothorax is when air leaks into
+                    the space between your lungs and chest wall, causing part or all of a lung to collapse.
+                    Pneumothorax is one of several causes of atelectasis.<LineBreak/>
+
+
+        <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                    
+                    
+
+A blocked airway can cause atelectasis. This is called obstructive atelectasis.<LineBreak/>
+                    Pressure from outside the lung also can cause atelectasis. This is called nonobstructive atelectasis.<LineBreak/>
+
+General anesthesia — which brings on a sleeplike state with the use of medicines before a procedure or surgery —
+                    is a common cause of atelectasis. It changes your regular pattern of breathing and affects
+                    the exchange of lung gases. This can cause the air sacs in your lungs to lose air. Nearly
+                    everyone who has major surgery has some amount of atelectasis. It often occurs after heart bypass surgery.<LineBreak/>
+
+When a blocked airway causes atelectasis, it may be due to:<LineBreak/>
+
+Mucus plug. A mucus plug is a buildup of sputum or phlegm in your airways.
+                    It commonly occurs during and after surgery because you can't cough.
+                    Drugs given during surgery make you breathe less deeply. So mucus that usually
+                    would move out of your lungs may build up in your airways. Suctioning the lungs during
+                    surgery helps clear them. But sometimes mucus still builds up. Mucus plugs also are common
+                    in children, people with cystic fibrosis and during severe asthma attacks.<LineBreak/>
+Foreign body. Atelectasis is common in children who have inhaled an object into their lungs, such as a peanut
+                    or part of a small toy.<LineBreak/>
+Tumor inside the airway. A growth, which may or may not be cancer, can narrow or block the airway.<LineBreak/>
+Possible causes of atelectasis due to pressure from outside the lung include:<LineBreak/>
+
+Injury. Chest trauma, such as from a fall or car accident, can cause you to avoid taking deep breaths due to pain. 
+                    This can lead to the squeezing of your lungs.<LineBreak/>
+Pleural effusion. This condition involves the buildup of fluid in the space between the 
+                    lining of your lungs and the inside of your chest wall.<LineBreak/>
+Pneumonia. Various types of pneumonia, which is a lung infection, can cause atelectasis.<LineBreak/>
+Pneumothorax. This is when air leaks into the space between your lungs and chest wall, causing some or all of a lung to collapse.<LineBreak/>
+Scarring of lung tissue. Injury, lung disease or surgery could cause scarring.<LineBreak/>
+Tumor. A large tumor can press against the lung and force air out of it.<LineBreak/>
+Risk factors
+Factors that make you more likely to get atelectasis include:<LineBreak/>
+
+Any condition that makes it hard to swallow.<LineBreak/>
+Needing to stay in bed over a long time and not having enough changes of position.<LineBreak/>
+Lung disease, such as asthma, bronchiectasis or cystic fibrosis.<LineBreak/>
+Recent surgery in the stomach area or chest.<LineBreak/>
+Recent general anesthesia.<LineBreak/>
+Weak breathing muscles due to muscular dystrophy, spinal cord injury or another neuromuscular condition.<LineBreak/>
+Medicines that may cause weak breathing.<LineBreak/>
+Pain or injury that may make it painful to cough or cause weak breathing, including stomach pain or a broken rib.<LineBreak/>
+Smoking.<LineBreak/>
+
+In adults, atelectasis most commonly occurs after major surgery. 
+                    If you're scheduled for surgery, talk with your doctor about ways to lower your risk. 
+                    Some research shows that certain breathing exercises and muscle training may lower the
+                    risk of atelectasis after some surgeries.<LineBreak/>
+
+
+
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+                    
+                    
+There are two major types:<LineBreak/>
+
+ A. Obstructive Atelectasis:
+
+Caused by a blockage (like mucus, tumor, or foreign body)
+ Air can’t reach alveoli → oxygen in alveoli gets absorbed → alveoli collapse<LineBreak/>
+
+ B.Non-obstructive Atelectasis:
+
+Caused by external pressure (pleural effusion, pneumothorax, enlarged heart, etc.)
+  from shallow breathing (e.g., after surgery, pain)<LineBreak/>
+
+Collapsed alveoli = no gas exchange in those areas
+→ Blood passing through that part of the lung doesn't pick up oxygen
+→ Causes low oxygen in the body (hypoxemia)<LineBreak/>
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Often no symptoms if mild<LineBreak/>
+ Shortness of breath (especially after surgery)<LineBreak/>
+ Rapid shallow breathing<LineBreak/>
+ Chest pain<LineBreak/>
+ Cough<LineBreak/>
+ Low oxygen saturation (SpO₂)<LineBreak/>
+ Fever (if it leads to infection)<LineBreak/>
+
+        <TextBlock Text="Complications" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Hypoxemia<LineBreak/>
+Pneumonia(due to mucus build-up)<LineBreak/>
+Respiratory failure (if widespread)<LineBreak/>
+ Reduced lung expansion over time<LineBreak/>
+
+        <TextBlock Text="Medical Treatments" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Treatment depends on the cause and severity:<LineBreak/>
+
+Chest physiotherapy<LineBreak/>
+Incentive spirometry (to encourage deep breathing after surgery)<LineBreak/>
+Nebulizers to loosen mucus<LineBreak/>
+Suctioning of airways (in severe blockages)<LineBreak/>
+Bronchoscopy to remove tumors or mucus plugs<LineBreak/>
+Oxygen therapy<LineBreak/>
+Treat underlying cause (infection, tumor, trauma, etc.)<LineBreak/>
+Encourage mobilization (walk around after surgery)<LineBreak/>
+
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Herbs can help prevent mucus buildup and support lung health — but not treat a collapse directly.<LineBreak/>
+
+Ginger tea: Natural anti-inflammatory and decongestant<LineBreak/>
+Steam inhalation with eucalyptus or mint: Opens airways and loosens mucus<LineBreak/>
+Licorice root: Used traditionally for lung infections<LineBreak/>
+Honey + lemon: Clears throat and soothes chest<LineBreak/>
+Turmeric: Fights inflammation in the respiratory tract<LineBreak/>
+Ginger,Clove,And Garlic Mixed with honey<LineBreak/>
+Black seed oil in Hot water<LineBreak/>
+
+These are supportive remedies, especially in mild atelectasis due to mucus.<LineBreak/>
+
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Use incentive spirometer after surgery<LineBreak/>
+ Practice deep breathing exercises<LineBreak/>
+ Get out of bed and move as soon as possible after surgery<LineBreak/>
+ Stay hydrated to loosen mucus<LineBreak/>
+ Avoid smoking <LineBreak/>
+ Practice good posture to expand the lungs<LineBreak/>
+ Steam inhalation during chest congestion<LineBreak/>
+ Use pillows to support chest during painful coughing (post-op)<LineBreak/>
+
+Summary:<LineBreak/>
+
+Atelectasis is a lung collapse condition where alveoli are deflated or blocked, reducing oxygen exchange.
+                    It often occurs after surgery or from blocked airways. Treatment includes breathing 
+                    exercises, physiotherapy, and airway clearance, while herbs may support lung function during recovery.
+
+                    
+
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+</Page>

@@ -1,0 +1,110 @@
+﻿<Page x:Class="Respire_.Epigglottis"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Epigglottis">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Style="{DynamicResource Mys}">
+            <StackPanel>
+
+                <TextBlock Text="Epiglottis" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-145,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55">
+
+
+Epiglottitis is a severe inflammation of the epiglottis — the flap of tissue at the base of the tongue that covers the windpipe (trachea) during swallowing to prevent food from entering the lungs.
+
+When inflamed, the epiglottis swells, which can block the airway and cause sudden difficulty breathing.
+It’s considered a medical emergency, especially in children.<LineBreak/>
+    
+        <TextBlock Text="Pathophysiology" Style="{DynamicResource textblock}" FontSize="36" />
+        <LineBreak/>
+
+In healthy people, the epiglottis opens and closes normally as you breathe, eat, and speak<LineBreak/>
+In epiglottitis:<LineBreak/>
+
+  Infection or trauma causes the epiglottis to swell<LineBreak/>
+   This swelling narrows or blocks the airway<LineBreak/>
+   Can lead to rapid oxygen deprivation<LineBreak/>
+
+It requires immediate medical treatment to prevent suffocation.<LineBreak/>
+
+        <TextBlock Text="Causes And Risk Factors" Style="{DynamicResource textblock}" FontSize="36" />
+        <LineBreak/>
+Bacterial infections (most commonly Haemophilus influenzae type B – Hib)<LineBreak/>
+Other bacteria: Streptococcus pneumoniae, Staphylococcus aureus<LineBreak/>
+Not being vaccinated  against Hib<LineBreak/>
+Thermal injury (hot food or chemical inhalation)<LineBreak/>
+Immune-suppressive conditions<LineBreak/>
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" />
+        <LineBreak/>Sudden shortness of breath<LineBreak/>
+                    Severe sore throat (but often without coughing)<LineBreak/>
+                    High fever<LineBreak/>
+Difficulty swallowing<LineBreak/>
+Muffled or hoarse voice<LineBreak/>
+Anxious or panicked appearance<LineBreak/>
+Drooling (because it hurts to swallow)<LineBreak/>
+Bluish lips or face – a late sign of oxygen loss<LineBreak/>
+
+ Children may sit leaning forward, drooling, and breathing noisily — a classic emergency sign.<LineBreak/>
+
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" />
+        <LineBreak/>
+
+This is a medical emergency. Do NOT delay.<LineBreak/>
+                    Hospital admission, often to ICU<LineBreak/>
+                   Airway protection – may need a breathing tube (intubation)<LineBreak/>
+                    IV antibiotics – to treat bacterial infection<LineBreak/>
+                   Steroids – reduce inflammation<LineBreak/>
+                    Oxygen therapy – if breathing is impaired<LineBreak/>
+Blood and throat cultures – to find the cause<LineBreak/>
+
+Most people recover well if treated quickly.<LineBreak/>
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" />
+        <LineBreak/>
+None. This is an emergency and should never be managed at home.<LineBreak/>
+However, after recovery, supportive remedies may soothe the throat:<LineBreak/>
+Black seed oil with Warm water for sipping or steam inhalation<LineBreak/>
+Honey + warm water – throat comfort<LineBreak/>
+Ginger tea– anti-inflammatory<LineBreak/>
+Garlic – immune booster during recovery<LineBreak/>
+Vitamin C – helps prevent infections<LineBreak/>
+Breathing exercises – useful after recovery<LineBreak/>
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" />
+        <LineBreak/>
+
+
+Vaccinate children with Hib vaccine (Haemophilus influenzae type B)<LineBreak/>
+Treat infections early (especially throat infections)<LineBreak/>
+Avoid secondhand smoke or irritants<LineBreak/>
+Practice good hygiene – handwashing and mask us<LineBreak/>
+ Let food cool down before eating (avoid burns)<LineBreak/>
+
+ Summary<LineBreak/>
+
+Epiglottitis is a life-threatening inflammation of the epiglottis that can block the airway.
+ It causes severe sore throat, drooling, difficulty breathing, and fever.
+ Immediate hospital care with antibiotics and airway support is crucial.
+
+
+                    
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+        
+    </Grid>
+</Page>

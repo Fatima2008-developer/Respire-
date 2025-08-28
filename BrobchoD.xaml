@@ -1,0 +1,122 @@
+﻿<Page x:Class="Respire_.BrobchoD"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="BrobchoD">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Bronchopulmonary Dysplasia" Style="{DynamicResource textblock}" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+                    
+Bronchopulmonary dysplasia (BPD) is a chronic lung disease primarily affecting premature
+                    infants who have required oxygen and/or mechanical ventilation after birth. 
+                    It results from damage to the developing lungs, particularly the tiny air sacs (alveoli) and airways (bronchi), often due to the need for prolonged respiratory support. 
+Here's a more detailed explanation:<LineBreak/>
+Prematurity and Lung Development:
+Infants born prematurely, especially those before 32 weeks of gestation, have underdeveloped lungs,
+                    making them more susceptible to lung injuries. <LineBreak/>
+Respiratory Support:
+To survive, these infants often require oxygen therapy and/or mechanical ventilation, which can, 
+                    ironically, damage the fragile lung tissues. <LineBreak/>
+Lung Damage:
+The pressure from ventilators and the oxygen itself can cause inflammation, fluid buildup, and 
+                    scarring in the lungs, hindering normal lung development. <LineBreak/>
+Consequences:
+This damage can lead to impaired gas exchange, making it difficult for the infant to breathe and leading to
+                    potential long-term breathing problems. <LineBreak/>
+Incidence:
+BPD is the most common respiratory complication in premature infants and affects thousands of neonates each year,
+                    according to a review on ScienceDirect.com. <LineBreak/>
+Severity:
+The severity of BPD can vary, with some infants recovering with minimal long-term effects, 
+                    while others may experience ongoing breathing difficulties and other complications. <LineBreak/> 
+        
+        <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+While prematurity and respiratory support are key factors, other factors like infections and genetics may 
+                    also play a role in BPD development. <LineBreak/>
+
+        
+                    
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+ Premature babies are born with immature lungs that don’t produce enough surfactant (a substance that keeps the lungs open)<LineBreak/>
+They often require extra oxygen or mechanical ventilation to survive<LineBreak/>
+These treatments, while life-saving, can injure the delicate lung tissue<LineBreak/>
+The result is inflammation, scarring, and poor lung growth, leading to long-term breathing difficulties<LineBreak/>
+
+It’s usually diagnosed when a baby still needs oxygen 28 days after birth, or past 36 weeks corrected age.<LineBreak/>
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+Fast breathing (tachypnea)<LineBreak/>
+Nasal flaring or chest <LineBreak/>
+Wheezing or grunting<LineBreak/>
+Poor feeding or slow weight gain<LineBreak/>
+Low oxygen levels<LineBreak/>
+ Increased risk of lung infections<LineBreak/>
+ May lead to long-term breathing problems, asthma-like symptoms, or need for oxygen therapy at home<LineBreak/>
+
+Some babies recover fully as their lungs grow, while others may have lifelong respiratory issues.<LineBreak/>
+
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+There is no cure, but BPD is managed over time with supportive care:<LineBreak/>
+
+Supplemental oxygen<LineBreak/>
+Mechanical ventilation (if necessary)<LineBreak/>
+Diuretics – reduce fluid in the lungs<LineBreak/>
+Bronchodilators– open the airways<LineBreak/>
+Steroids – reduce lung inflammation<LineBreak/>
+Vitamin A – supports lung healing<LineBreak/>
+High-calorie nutrition – to support growth<LineBreak/>
+Vaccines – prevent RSV, flu, and pneumonia<LineBreak/>
+ Regular monitoring of oxygen saturation and lung development<LineBreak/>
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Not for newborns — these are only applicable as the child gets older and with a doctor’s advice.<LineBreak/>
+
+Moringa or scent leaf tea – anti-inflammatory, supports lung function<LineBreak/>
+Garlic – immune booster<LineBreak/>
+Honey (only after age 1) – soothes cough and throat<LineBreak/>
+Basil and ginger mix– eases wheezing and congestion<LineBreak/>
+Humidifiers– keep airways moist<LineBreak/>
+Breathing exercises for older children<LineBreak/>
+        <TextBlock Text="Home Prevention And Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+ Keep baby away from smoke and fumes<LineBreak/>
+ Stay up to date with vaccines (flu, RSV, pneumococcal)<LineBreak/>
+ Practice strict hygiene to avoid infections<LineBreak/>
+ Provide nutritious, high-calorie feeds to support growt<LineBreak/>
+Keep air clean and humidified<LineBreak/>
+Attend all follow-up appointments with a pediatric pulmonologist<LineBreak/>
+
+ Summary<LineBreak/>
+
+Bronchopulmonary Dysplasia (BPD) is a chronic lung disease seen in premature infants who needed oxygen or mechanical ventilation.
+ It causes breathing difficulties due to lung injury and poor development.
+ Though there is no cure, it can be managed with oxygen therapy, medication, good nutrition, and infection prevention.
+Some children recover completely as they grow, while others may need long-term respiratory care.
+
+
+
+
+
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

@@ -1,0 +1,144 @@
+﻿<Page x:Class="Respire_.Dyspnea"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Dyspnea">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+
+                <TextBlock Text="Dyspnea" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+
+Dyspnea, commonly known as shortness of breath, is the medical term for the sensation of uncomfortable or labored breathing.
+                    It's a subjective feeling that can range from mild and temporary to severe and chronic. Essentially, it's 
+                    the feeling of not being able to get enough air, or that breathing is difficult or labored. <LineBreak/>
+More details:<LineBreak/>
+Subjective Experience:
+Dyspnea is a personal experience, meaning it's what the individual feels and describes. <LineBreak/>
+Variety of Sensations:
+People may describe dyspnea as feeling like they can't take a deep enough breath, chest tightness, or an overall 
+                    sensation of "air hunger". <LineBreak/>
+
+It is not a disease, but a symptom of many lung, heart, blood, or anxiety-related conditions.<LineBreak/>
+
+        
+
+        <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+
+Common Causes of Dyspnea:<LineBreak/>
+
+Respiratory causes:<LineBreak/>
+
+ Asthma<LineBreak/>
+ COPD<LineBreak/>
+ Pneumonia<LineBreak/>
+ Pulmonary embolism<LineBreak/>
+ Lung cancer<LineBreak/>
+ Pulmonary fibrosis<LineBreak/>
+ COVID-19<LineBreak/>
+
+Cardiac causes:<LineBreak/>
+
+ Heart failure<LineBreak/>
+ Arrhythmias<LineBreak/>
+ Pericardial effusion<LineBreak/>
+
+Other causes:<LineBreak/>
+
+ Anemia<LineBreak/>
+ Anxiety or panic disorder<LineBreak/>
+ Obesity or deconditioning<LineBreak/>
+
+Dyspnea is not the same as tachypnea (rapid breathing) or hyperpnea (deep breathing), although it may be associated with them. <LineBreak/>
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Breathing is normally automatic and effortless.<LineBreak/>
+In dyspnea, something interferes with normal oxygen exchange, such as:<LineBreak/>
+
+ Blockage or narrowing of airways<LineBreak/>
+ Fluid in or around the lungs<LineBreak/>
+ Low oxygen in the blood<LineBreak/>
+ Muscle fatigue in the chest<LineBreak/>
+ Excess carbon dioxide buildup<LineBreak/>
+
+This creates a sensation of air hunger and often panic.<LineBreak/>
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+
+Tightness in the chest<LineBreak/>
+Feeling of suffocation or not getting enough air<LineBreak/>
+Fast or shallow breathing (tachypnea)<LineBreak/>
+Dizziness, fatigue, or confusion<LineBreak/>
+Bluish lips or fingers (in severe cases)<LineBreak/>
+ May trigger anxiety or panic attacks<LineBreak/>
+
+The intensity can be mild (after walking) or severe (even at rest).<LineBreak/>
+
+        <TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+
+Treatment depends on the underlying cause, but may include:<LineBreak/>
+
+Bronchodilators or inhalers – asthma/COPD<LineBreak/>
+Steroids – reduce airway inflammation<LineBreak/>
+Diuretics – if caused by heart failure or fluid buildup<LineBreak/>
+Antibiotics – for infections<LineBreak/>
+Oxygen therapy – in low oxygen cases<LineBreak/>
+Hospitalization – if breathing is severely impaired<LineBreak/>
+
+Diagnosis often involves: chest X-rays, oxygen levels, ECG, and blood tests.<LineBreak/>
+
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Only suitable for non-emergency, mild cases or during recovery:<LineBreak/>
+
+Steam inhalation  with scent leaf or eucalyptus<LineBreak/>
+Ginger + garlic + honey tea – reduces airway inflammation<LineBreak/>
+Garlic syrup – may help open airways<LineBreak/>
+Honey in warm water – soothes throat and mild cough<LineBreak/>
+breathing exercises – belly breathing, pursed-lip breathing<LineBreak/>
+Elevate the head during sleep<LineBreak/>
+
+Severe dyspnea requires urgent medical care.<LineBreak/>
+
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+
+Avoid triggers (smoke, dust, strong perfumes)<LineBreak/>
+ Wear a mask in polluted areas<LineBreak/>
+Practice daily breathing exercises<LineBreak/>
+Hydrate well to thin secretions<LineBreak/>
+ Eat a diet rich in antioxidants and iron<LineBreak/>
+Keep environment clean to reduce allergens<LineBreak/>
+Stop smoking or avoid secondhand smoke<LineBreak/>
+Treat underlying medical conditions early<LineBreak/>
+ Summary<LineBreak/>
+
+Dyspnea means shortness of breath, and it can be a sign of many serious conditions like asthma, heart failure, or infections.
+It causes a feeling of tightness or air hunger and may be mild or life-threatening.
+Treatment depends on the cause and may include inhalers, oxygen, or medications.
+
+
+
+
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

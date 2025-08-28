@@ -1,0 +1,96 @@
+﻿<Page x:Class="Respire_.Common_Cold"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Common_Cold">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Common Cold" Style="{DynamicResource textblock}" TextWrapping="Wrap" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}"  HorizontalAlignment="Left" Click="Button_Click"
+                        VerticalAlignment="Top" Margin="5,-140,50,50"
+                Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+
+
+The common cold is a viral infection that primarily affects the upper respiratory tract, including the nose, throat, and sinuses.
+                    It's one of the most frequent illnesses experienced by humans, with symptoms ranging from a runny or 
+                    stuffy nose, sore throat, and cough to fatigue, headache, and mild fever. <LineBreak/>
+
+        <TextBlock Text="Causes" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+It’s caused by several types of viruses, most commonly the rhinovirus.<LineBreak/>
+
+        <TextBlock Text="PathoPhysiology" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+the virus enters the body through the nose, mouth, or eyes, usually by:<LineBreak/>
+
+   Touching contaminated surfaces<LineBreak/>
+   Breathing in infected droplets (coughing/sneezing)<LineBreak/>
+It infects the lining of the nose and throat<LineBreak/>
+ The body reacts by producing mucus,inflammation, and mild immune response<LineBreak/>
+ It usually clears on its own within 7–10 days<LineBreak/>
+
+        <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+Runny or stuffy nose<LineBreak/>
+Sneezing<LineBreak/>
+Sore throat<LineBreak/>
+Cough<LineBreak/>
+Mild fever or chills (especially in children)<LineBreak/>
+Tiredness or body aches<LineBreak/>
+ Sometimes headache or watery eyes<LineBreak/>
+
+The symptoms are usually mild, but can last longer in people with weaker immunity.<LineBreak/>
+
+        <TextBlock Text="Medical Treeatment" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+There’s no cure, but treatment is supportive:<LineBreak/>
+
+Paracetamol or acetaminophen – for fever and aches<LineBreak/>
+Decongestants – reduce nasal stuffiness<LineBreak/>
+Antihistamines– ease sneezing and runny nose<LineBreak/>
+Rest and hydration – most important<LineBreak/>
+Antibiotics are not helpful unless a bacterial infection develops<LineBreak/>
+
+        <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+These can ease symptoms and speed up recovery:<LineBreak/>
+
+Steam inhalation with eucalyptus or scent leaf<LineBreak/>
+Lemon + honey + ginger tea – boosts immunity<LineBreak/>
+Honey alone – soothes throat and cough<LineBreak/>
+Garlic soup – antimicrobial and immune booster<LineBreak/>
+Peppermint or clove tea – for congestion<LineBreak/>
+Warm fluids – thin mucus and comfort throat<LineBreak/>
+
+        <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+Wash hands regularly<LineBreak/>
+Avoid touching your face<LineBreak/>
+Sanitize shared objects (phones, doorknobs)<LineBreak/>
+ Get enough rest and proper nutrition<LineBreak/>
+Keep surroundings clean<LineBreak/>
+ Avoid close contact with sick people<LineBreak/>
+ Stay hydrated<LineBreak/>
+
+ Summary<LineBreak/>
+
+The Common Cold is a mild viral infection of the nose and throat.
+It causes sneezing, sore throat, runny nose, and fatigue.
+ It usually gets better in a few days, and treatments focus on rest, fluids, and managing symptoms.
+Prevention is key, especially hand hygiene.
+
+
+</TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

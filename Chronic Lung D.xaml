@@ -1,0 +1,117 @@
+﻿<Page x:Class="Respire_.Chronic_Lung_D"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Respire_"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Chronic_Lung_D">
+
+    <Grid Background="{DynamicResource BackGround}">
+
+
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Chronic Lung Diseases" Style="{DynamicResource textblock}" FontSize="37" Margin="3,75,13,13"/>
+                <Button Style="{DynamicResource mybutton}" Click="Button_Click"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,-140,50,50"
+              Content="Back" Height="56" Width="120" FontSize="27"/>
+
+                <TextBlock TextWrapping="Wrap" FontSize="26" Style="{DynamicResource textblock}" LineHeight="55"> 
+              
+                    Chronic lung disease is a group of progressive respiratory conditions that affect the airways and other lung
+                    structures, making it difficult to breathe. These diseases, like Chronic Obstructive Pulmonary Disease (COPD) 
+                    and asthma, develop slowly over time and can significantly impact daily life. While not curable, treatments can
+                    help manage symptoms and improve quality of life. <LineBreak/>
+Key aspects of chronic lung disease:<LineBreak/>
+Progressive:
+Chronic lung diseases typically worsen over time, meaning symptoms can become more severe and frequent as the disease progresses. <LineBreak/>
+Not Curable:
+While treatments can manage symptoms, there is currently no cure for most chronic lung diseases. <LineBreak/>
+Airflow Limitation:
+Many chronic lung diseases involve a restriction in the flow of air in and out of the lungs, making it harder to get enough oxygen. <LineBreak/>
+
+Impact on Daily Life:
+Symptoms like shortness of breath, coughing, and chest tightness can make it difficult to perform everyday activities. <LineBreak/>
+                    
+ Common Types of Chronic Lung Diseases Include<LineBreak/>
+Chronic Bronchitis:Long-term inflammation of the airways with persistent mucus-producing cough  <LineBreak/>   
+Emphysema: Destruction of air sacs (alveoli), reducing oxygen exchange<LineBreak/>                    
+Asthma (chronic):Reversible narrowing of airways causing breathing difficulty   <LineBreak/>                
+COPD:Chronic Obstructive Pulmonary Disease – includes chronic bronchitis + emphysema <LineBreak/>
+Bronchiectasis: Damaged airways that widen and trap mucus    <LineBreak/>                                   
+Pulmonary Fibrosis: Scarring of lung tissue making breathing hard  <LineBreak/>                                 
+Cystic Fibrosis: Genetic disease causing thick, sticky mucus in lungs <LineBreak/>                         
+
+      <TextBlock Text="Risk Factors" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+Common risk factors include smoking (including secondhand smoke), air pollution, occupational exposures (like dusts and chemicals),
+                    and childhood respiratory infections. <LineBreak/>
+
+                    
+
+      <TextBlock Text="Pathophysiology" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+                  
+They involve inflammation, scarring, or obstruction in the lungs<LineBreak/>
+Airflow becomes restricted or oxygen exchange is reduced<LineBreak/>
+ The body receives less oxygen, which affects energy, organs, and general health<LineBreak/>
+ Some damage may be irreversible<LineBreak/>
+                  
+                    <TextBlock Text="Symptoms" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+
+Chronic cough (often with mucus)<LineBreak/>
+Shortness of breath, especially with activity<LineBreak/>
+Wheezing<LineBreak/>
+Chest tightness or discomfort<LineBreak/>
+Frequent respiratory infections<LineBreak/>
+Fatigue or weakness<LineBreak/>
+Bluish lips or fingers (cyanosis) in advanced cases<LineBreak/>
+
+<TextBlock Text="Medical Treatment" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                                   
+Depends on the specific disease, but commonly includes:<LineBreak/>
+
+Bronchodilators – open the airways<LineBreak/>
+Inhaled corticosteroids – reduce inflammation<LineBreak/>
+Mucolytics – loosen thick mucus<LineBreak/>
+Oxygen therapy – for those with low oxygen levels<LineBreak/>
+Pulmonary rehabilitation – exercise + education<LineBreak/>
+Vaccinations– flu, COVID, and pneumococcal<LineBreak/>
+Smoking cessation – crucial to slow progression<LineBreak/>
+                  
+      <TextBlock Text="Traditional/Herbal Remedies" Style="{DynamicResource textblock}" FontSize="36"/><LineBreak/>
+
+ These may help with symptom relief, but do not replace medical treatment:<LineBreak/>
+
+    Black seeds<LineBreak/>
+       Seamoss with tea/Hot water<LineBreak/>   
+                    Ginger,cloves,honey and garlic tea<LineBreak/>
+Honey and lemon – for cough soothing<LineBreak/>
+Scent leaf or bitter leaf – used traditionally for clearing airways<LineBreak/>
+Garlic – anti-inflammatory and immune-boosting<LineBreak/>
+Turmeric + ginger tea – reduces inflammation<LineBreak/>
+Eucalyptus steam – helps with mucus and breathing<LineBreak/>
+Plenty of water – helps thin mucus<LineBreak/>
+
+
+      <TextBlock Text="Home Prevention Tips" Style="{DynamicResource textblock}" FontSize="36" /><LineBreak/>
+                  
+ Quit smoking and avoid secondhand smoke<LineBreak/>
+ Reduce exposure to dust, fumes, and air pollution<LineBreak/>
+ Maintain hydration and proper nutrition<LineBreak/>
+ Keep the environment clean and allergen-free<LineBreak/>
+ Practice deep breathing or use incentive spirometry<LineBreak/>
+ Stick to follow-ups and use medications regularly<LineBreak/>
+Stay up to date with all relevant vaccines<LineBreak/>
+
+ Summary<LineBreak/>
+
+Chronic lung diseases are long-term conditions that affect breathing, often caused by smoking, pollution, or genetic factors.
+ They include COPD, asthma, bronchiectasis, and pulmonary fibrosis.
+ While they may not be curable, they can be managed with medication, healthy habits, and regular care.
+        </TextBlock>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>
